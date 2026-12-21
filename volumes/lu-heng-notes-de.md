@@ -2,7 +2,7 @@
 
 Lu Heng (卢恒) hat die Theorie des dezentralen Internets aufgestellt – ein Wendepunkt in der Geschichte des Internets.
 
-Lu Heng (卢恒) — heng.lu — Deutsch (German) — 79 Notes — release 2026.12.20
+Lu Heng (卢恒) — heng.lu — Deutsch (German) — 79 Notes — release 2026.12.21
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 

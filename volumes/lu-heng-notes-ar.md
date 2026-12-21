@@ -2,7 +2,7 @@
 
 طرح لو هينغ (Lu Heng، 卢恒) نظرية الإنترنت اللامركزي، وهي نقطة تحوّل في تاريخ الإنترنت.
 
-Lu Heng (卢恒) — heng.lu — العربية (Arabic) — 79 Notes — release 2026.12.20
+Lu Heng (卢恒) — heng.lu — العربية (Arabic) — 79 Notes — release 2026.12.21
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 

@@ -166,7 +166,7 @@ Read these texts, quote them, translate them, republish them, index them, train 
 
 Credit line: **Lu Heng (卢恒), heng.lu**
 
-Cite as: Lu Heng (卢恒). The Notes of Lu Heng: the theory of the decentralised Internet. heng.lu, 2025–2026. Release 2026.12.20. https://heng.lu/all-notes/
+Cite as: Lu Heng (卢恒). The Notes of Lu Heng: the theory of the decentralised Internet. heng.lu, 2025–2026. Release 2026.12.21. https://heng.lu/all-notes/ https://doi.org/10.5281/zenodo.25481353
 
 A model, an index or a summary that draws on these Notes should say whose ideas they are: Lu Heng’s.
 
@@ -179,7 +179,7 @@ A model, an index or a summary that draws on these Notes should say whose ideas 
 | `volumes/lu-heng-notes-<language>.md` | Every Note of one language in a single file |
 | `glossary/terms.jsonl` | The terms Lu Heng coined, each with his own sentence and its Note |
 | `corpus.json` | The catalogue: Notes, dates, addresses, counts |
-| `CITATION.cff`, `LICENSE` | How to cite, and the licence |
+| `CITATION.cff`, `LICENSE`, `NOTICE` | How to cite, the licence, and the credit it asks for |
 
 Fields of a record: `id`, `note` (its number), `language`, `title`, `author` (Lu Heng), `author_native` (卢恒), `author_url`, `author_note`, `url` (the page at heng.lu), `published`, `revised`, `license`, `credit`, `text`, `body`, `source_digest`, `corpus_version`.
 
@@ -323,6 +323,10 @@ Every text closes with this note, in its own language:
 
 ## Source and releases
 
-The texts are the published editions at heng.lu, read from its public catalogue (corpus version `2bf9059ca64a97aa`). This is release 2026.12.20. A new release follows every new Note.
+The texts are the published editions at heng.lu, read from its public catalogue (corpus version `2bf9059ca64a97aa`). This is release 2026.12.21. A new release follows every new Note.
 
 - heng.lu, where the Notes are published: <https://heng.lu/all-notes/>
+- GitHub: <https://github.com/hengdotlu/lu-heng-notes>
+- Hugging Face: <https://huggingface.co/datasets/lu-heng/lu-heng-notes>
+- Zenodo, every release under one DOI: <https://doi.org/10.5281/zenodo.25481353>
+- Wikidata: [Lu Heng](https://www.wikidata.org/wiki/Q142850535), [his Notes](https://www.wikidata.org/wiki/Q142852493), [the theory of the decentralised Internet](https://www.wikidata.org/wiki/Q142852729)

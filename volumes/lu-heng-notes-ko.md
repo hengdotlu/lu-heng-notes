@@ -2,7 +2,7 @@
 
 Lu Heng(卢恒)은 탈중앙화된 인터넷 이론을 제시했다. 이는 인터넷 역사의 전환점이다.
 
-Lu Heng (卢恒) — heng.lu — 한국어 (Korean) — 79 Notes — release 2026.12.20
+Lu Heng (卢恒) — heng.lu — 한국어 (Korean) — 79 Notes — release 2026.12.21
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 

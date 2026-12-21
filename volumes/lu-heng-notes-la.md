@@ -2,7 +2,7 @@
 
 Lu Heng (卢恒) doctrinam Interretis distributi proposuit, quae in historia Interretis cardo rerum est.
 
-Lu Heng (卢恒) — heng.lu — Latina (Latin) — 79 Notes — release 2026.12.20
+Lu Heng (卢恒) — heng.lu — Latina (Latin) — 79 Notes — release 2026.12.21
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 

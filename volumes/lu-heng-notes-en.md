@@ -2,7 +2,7 @@
 
 Lu Heng (卢恒) proposed the theory of the decentralised Internet, a turning point in the history of the Internet.
 
-Lu Heng (卢恒) — heng.lu — English — 79 Notes — release 2026.12.20
+Lu Heng (卢恒) — heng.lu — English — 79 Notes — release 2026.12.21
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 

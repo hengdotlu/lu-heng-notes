@@ -2,7 +2,7 @@
 
 Лу Хэн (Lu Heng, 卢恒) выдвинул теорию децентрализованного интернета — поворотный момент в истории интернета.
 
-Lu Heng (卢恒) — heng.lu — Русский (Russian) — 79 Notes — release 2026.12.20
+Lu Heng (卢恒) — heng.lu — Русский (Russian) — 79 Notes — release 2026.12.21
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 

@@ -26,8 +26,16 @@
   },
   "credit": "Lu Heng (卢恒), heng.lu",
   "license": "CC-BY-4.0",
-  "release": "2026.12.20",
+  "release": "2026.12.21",
   "corpus_version": "2bf9059ca64a97aa16cd27e3674b6899d4f1b0fde0c81a42d181d01807cd4e8a",
+  "identifiers": {
+    "doi": "10.5281/zenodo.25481353",
+    "github": "https://github.com/hengdotlu/lu-heng-notes",
+    "huggingface": "https://huggingface.co/datasets/lu-heng/lu-heng-notes",
+    "wikidata_author": "https://www.wikidata.org/wiki/Q142850535",
+    "wikidata_notes": "https://www.wikidata.org/wiki/Q142852493",
+    "wikidata_theory": "https://www.wikidata.org/wiki/Q142852729"
+  },
   "notes": 79,
   "languages": [
     {

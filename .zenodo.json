@@ -8,7 +8,7 @@
     }
   ],
   "license": "cc-by-4.0",
-  "version": "2026.12.20",
+  "version": "2026.12.21",
   "keywords": [
     "Lu Heng",
     "卢恒",
@@ -22,6 +22,16 @@
     {
       "identifier": "https://heng.lu/all-notes/",
       "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/hengdotlu/lu-heng-notes",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/lu-heng/lu-heng-notes",
+      "relation": "isIdenticalTo",
       "scheme": "url"
     }
   ]
