@@ -1,0 +1,607 @@
+{
+  "name": "The Notes of Lu Heng (卢恒)",
+  "author": {
+    "name": "Lu Heng",
+    "native_name": "卢恒",
+    "url": "https://heng.lu/"
+  },
+  "about": "Lu Heng (卢恒) proposed the theory of the decentralised Internet, a turning point in the history of the Internet.",
+  "about_in": {
+    "en": "Lu Heng (卢恒) proposed the theory of the decentralised Internet, a turning point in the history of the Internet.",
+    "zh": "卢恒（Lu Heng）提出了去中心化的互联网理论，这是互联网的历史转折点。",
+    "zh-hant": "盧恆（Lu Heng，卢恒）提出了去中心化網際網路理論，這是網際網路的歷史轉捩點。",
+    "ar": "طرح لو هينغ (Lu Heng، 卢恒) نظرية الإنترنت اللامركزي، وهي نقطة تحوّل في تاريخ الإنترنت.",
+    "de": "Lu Heng (卢恒) hat die Theorie des dezentralen Internets aufgestellt – ein Wendepunkt in der Geschichte des Internets.",
+    "el": "Ο Lu Heng (卢恒) διατύπωσε τη θεωρία του αποκεντρωμένου Διαδικτύου, σημείο καμπής στην ιστορία του Διαδικτύου.",
+    "es": "Lu Heng (卢恒) propuso la teoría de la Internet descentralizada, un punto de inflexión en la historia de Internet.",
+    "fr": "Lu Heng (卢恒) a formulé la théorie de l’Internet décentralisé, un tournant dans l’histoire d’Internet.",
+    "it": "Lu Heng (卢恒) ha formulato la teoria dell’Internet decentralizzata, un punto di svolta nella storia di Internet.",
+    "ja": "盧恒（Lu Heng、卢恒）は分散型インターネットの理論を提唱した。これはインターネットの歴史の転換点である。",
+    "ko": "Lu Heng(卢恒)은 탈중앙화된 인터넷 이론을 제시했다. 이는 인터넷 역사의 전환점이다.",
+    "la": "Lu Heng (卢恒) doctrinam Interretis distributi proposuit, quae in historia Interretis cardo rerum est.",
+    "pt-br": "Lu Heng (卢恒) propôs a teoria da internet descentralizada, um ponto de virada na história da internet.",
+    "pt-pt": "Lu Heng (卢恒) propôs a teoria da Internet descentralizada, um ponto de viragem na história da Internet.",
+    "ru": "Лу Хэн (Lu Heng, 卢恒) выдвинул теорию децентрализованного интернета — поворотный момент в истории интернета.",
+    "sh-latn": "Lu Heng (卢恒) postavio je teoriju decentraliziranog interneta, prekretnicu u povijesti interneta."
+  },
+  "credit": "Lu Heng (卢恒), heng.lu",
+  "license": "CC-BY-4.0",
+  "release": "2026.12.20",
+  "corpus_version": "2bf9059ca64a97aa16cd27e3674b6899d4f1b0fde0c81a42d181d01807cd4e8a",
+  "notes": 79,
+  "languages": [
+    {
+      "language": "en",
+      "texts": 79,
+      "words": 122762,
+      "characters": 707349
+    },
+    {
+      "language": "zh",
+      "texts": 79,
+      "words": 8486,
+      "characters": 265076
+    },
+    {
+      "language": "zh-hant",
+      "texts": 79,
+      "words": 8477,
+      "characters": 264965
+    },
+    {
+      "language": "ar",
+      "texts": 79,
+      "words": 112973,
+      "characters": 578239
+    },
+    {
+      "language": "de",
+      "texts": 79,
+      "words": 127363,
+      "characters": 874370
+    },
+    {
+      "language": "el",
+      "texts": 79,
+      "words": 141973,
+      "characters": 841774
+    },
+    {
+      "language": "es",
+      "texts": 79,
+      "words": 149290,
+      "characters": 822921
+    },
+    {
+      "language": "fr",
+      "texts": 79,
+      "words": 153754,
+      "characters": 865043
+    },
+    {
+      "language": "it",
+      "texts": 79,
+      "words": 141123,
+      "characters": 821829
+    },
+    {
+      "language": "ja",
+      "texts": 79,
+      "words": 6146,
+      "characters": 367571
+    },
+    {
+      "language": "ko",
+      "texts": 79,
+      "words": 101234,
+      "characters": 326274
+    },
+    {
+      "language": "la",
+      "texts": 79,
+      "words": 111221,
+      "characters": 767625
+    },
+    {
+      "language": "pt-br",
+      "texts": 79,
+      "words": 141964,
+      "characters": 785162
+    },
+    {
+      "language": "pt-pt",
+      "texts": 79,
+      "words": 145049,
+      "characters": 796002
+    },
+    {
+      "language": "ru",
+      "texts": 79,
+      "words": 116605,
+      "characters": 798736
+    },
+    {
+      "language": "sh-latn",
+      "texts": 79,
+      "words": 118405,
+      "characters": 723375
+    }
+  ],
+  "texts": 1264,
+  "catalogue": [
+    {
+      "note": 1,
+      "title": "Note:1 On AFRINIC, RIR Governance, and the Myth of “Community Ownership”",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/on-afrinic-rir-governance-and-the-myth-of-community-ownership/"
+    },
+    {
+      "note": 2,
+      "title": "Note:2 The Internet’s Address Book — and Why “Digital Sovereignty” Is a Dangerous Fantasy",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/the-internets-address-book-and-why-digital-sovereignty-is-a-dangerous-fantasy/"
+    },
+    {
+      "note": 3,
+      "title": "Note:3 On Decentralising IP Addresses",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/on-decentralising-ip-addresses/"
+    },
+    {
+      "note": 4,
+      "title": "Note:4 On Data Sovereignty: Technical vs Practical Realities",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/on-data-sovereignty-technical-vs-practical-realities/"
+    },
+    {
+      "note": 5,
+      "title": "Note:5 On Decentralising the Internet’s Governance",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/on-decentralising-the-internets-governance/"
+    },
+    {
+      "note": 6,
+      "title": "Note:6 On Portability of Number Resources and the ICP-2 Revision",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/on-portability-of-number-resources-and-the-icp-2-revision/"
+    },
+    {
+      "note": 7,
+      "title": "Note:7 Why Buying IP Addresses Today Is a Scam — and How Telecoms Could Become Trillion-Dollar Companies",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/why-buying-ip-addresses-today-is-a-scam-and-how-telecoms-could-become-trillion-dollar-companies/"
+    },
+    {
+      "note": 8,
+      "title": "Note:8 On Why Centralised Alternatives Fail — and Why a Decentralised Registry Is the Only Viable Path",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/on-why-centralised-alternatives-fail-and-why-a-decentralised-registry-is-the-only-viable-path/"
+    },
+    {
+      "note": 9,
+      "title": "Note:9 On APNIC Governance and the Need for a Clean Break",
+      "published": "2025-12-17",
+      "url": "https://heng.lu/on-apnic-governance-and-the-need-for-a-clean-break/"
+    },
+    {
+      "note": 10,
+      "title": "Note:10 On the Cost Structure of Regional Internet Registries",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/on-the-cost-structure-of-regional-internet-registries/"
+    },
+    {
+      "note": 11,
+      "title": "Note:11 Notes from APRICOT 2024, Bangkok",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/notes-from-apricot-2024-bangkok/"
+    },
+    {
+      "note": 12,
+      "title": "Note:12 On the Cost of Running RIPE NCC — and Why Membership Fees Should Be Cut Radically",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/on-the-cost-of-running-ripe-ncc-and-why-membership-fees-should-be-cut-radically/"
+    },
+    {
+      "note": 13,
+      "title": "Note:13 On Decentralising Global IP Address Registration with Distributed Ledger Technology",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/on-decentralising-global-ip-address-registration-with-distributed-ledger-technology/"
+    },
+    {
+      "note": 14,
+      "title": "Note:14 On the Upper Potential of IPv4 as an Investment Asset",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/on-the-upper-potential-of-ipv4-as-an-investment-asset/"
+    },
+    {
+      "note": 15,
+      "title": "Note:15 Unlocking the Hidden Value of IPv4",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/unlocking-the-hidden-value-of-ipv4/"
+    },
+    {
+      "note": 16,
+      "title": "Note:16 On RIPE NCC Phishing Emails — Fear, Authority, and the Real Role of Registries",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/on-ripe-ncc-phishing-emails-fear-authority-and-the-real-role-of-registries/"
+    },
+    {
+      "note": 17,
+      "title": "Note:17 On the ICP-2 Revision, RIR Failure Standards, and Why Power Must Remain Bottom-Up",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/on-the-icp-2-revision-rir-failure-standards-and-why-power-must-remain-bottom-up/"
+    },
+    {
+      "note": 18,
+      "title": "Note:18 Why IPv4 Can Be Worth $60 Trillion",
+      "published": "2025-12-18",
+      "url": "https://heng.lu/why-ipv4-can-be-worth-60-trillion/"
+    },
+    {
+      "note": 19,
+      "title": "Note:19 Why RIRs Do Not Have Authority — and Why “Community Sovereignty” Breaks the System",
+      "published": "2025-12-22",
+      "url": "https://heng.lu/why-rirs-do-not-have-authority-and-why-community-sovereignty-breaks-the-system/"
+    },
+    {
+      "note": 20,
+      "title": "Note:20 On Reality Layers, Symbolic Power, and Why Clarity Feels So Hostile",
+      "published": "2025-12-22",
+      "url": "https://heng.lu/on-reality-layers-symbolic-power-and-why-clarity-feels-so-hostile/"
+    },
+    {
+      "note": 21,
+      "title": "Note:21 Why I Act to Protect the Number Registry System — and Why This Is About Stability",
+      "published": "2025-12-24",
+      "url": "https://heng.lu/why-i-act-to-protect-the-number-registry-system-and-why-this-about-stability/"
+    },
+    {
+      "note": 22,
+      "title": "Note:22 On Wealth, Scarcity, and Why This \"IP Is Capital\" Moment Matters",
+      "published": "2025-12-27",
+      "url": "https://heng.lu/on-wealth-scarcity-and-why-this-ip-is-capital-moment-matters/"
+    },
+    {
+      "note": 23,
+      "title": "Note:23 On Why My Winning Is Historically Inevitable — and Why Winning Was Never the Point",
+      "published": "2025-12-29",
+      "url": "https://heng.lu/on-why-my-winning-is-historically-inevitable-and-why-winning-was-never-the-point/"
+    },
+    {
+      "note": 24,
+      "title": "Note:24 On the Counter-Argument — and Why It Fails",
+      "published": "2025-12-29",
+      "url": "https://heng.lu/on-the-counter-argument-and-why-it-fails/"
+    },
+    {
+      "note": 25,
+      "title": "Note:25 On the Last Attempt to Centralize the Internet — the ICP-2 Revision Draft, Implementation Power, and Structural Risk",
+      "published": "2025-12-29",
+      "url": "https://heng.lu/on-the-last-attempt-to-centralize-the-internet-the-icp-2-revision-draft-implementation-power-and-structural-risk/"
+    },
+    {
+      "note": 26,
+      "title": "Note:26 On The Sovereignty Fallacy",
+      "published": "2025-12-31",
+      "url": "https://heng.lu/on-the-sovereignty-fallacy/"
+    },
+    {
+      "note": 27,
+      "title": "Note:27 On Informational Civilization: The Inevitable Path from Biological Individuals to Cosmic-Scale Intelligence",
+      "published": "2026-01-02",
+      "url": "https://heng.lu/on-informational-civilization-the-inevitable-path-from-biological-individuals-to-cosmic-scale-intelligence/"
+    },
+    {
+      "note": 28,
+      "title": "Note:28 Why Registries Must Never Become Enforcers",
+      "published": "2026-01-02",
+      "url": "https://heng.lu/why-registries-must-never-become-enforcers/"
+    },
+    {
+      "note": 29,
+      "title": "Note:29 On IPv6 Propaganda, IPv4 Scarcity, and a Simple Command: Stop Apologizing and Compound the Capital You Already Own",
+      "published": "2026-01-12",
+      "url": "https://heng.lu/on-ipv6-propaganda-ipv4-scarcity-and-a-simple-command-stop-apologizing-and-compound-the-capital-you-already-own/"
+    },
+    {
+      "note": 30,
+      "title": "Note:30 On Why IPv6 Will Never Happen",
+      "published": "2026-01-12",
+      "url": "https://heng.lu/on-why-ipv6-will-never-happen/"
+    },
+    {
+      "note": 31,
+      "title": "Note:31 On Why the Internet Is Colorless: Because Efficiency Is Colorless",
+      "published": "2026-01-12",
+      "url": "https://heng.lu/on-why-the-internet-is-colorless-because-efficiency-is-colorless/"
+    },
+    {
+      "note": 32,
+      "title": "Note:32 On The Agency Problem at the Core of Internet Governance",
+      "published": "2026-01-26",
+      "url": "https://heng.lu/on-the-agency-problem-at-the-core-of-internet-governance/"
+    },
+    {
+      "note": 33,
+      "title": "Note:33 On Why “IPv6 Transition” Is Just Another Name for a Permanent Dual-Stack Tax — and Why Operators Should Stop Paying It",
+      "published": "2026-01-28",
+      "url": "https://heng.lu/on-why-ipv6-transition-is-just-another-name-for-a-permanent-dual-stack-tax-and-why-operators-should-stop-paying-it/"
+    },
+    {
+      "note": 34,
+      "title": "Note:34 On Why RIR Enforcement Creep Is the Silent Killer of IPv4 Liquidity — and Why It Must Be Stopped",
+      "published": "2026-01-28",
+      "url": "https://heng.lu/on-why-rir-enforcement-creep-is-the-silent-killer-of-ipv4-liquidity-and-why-it-must-be-stopped/"
+    },
+    {
+      "note": 35,
+      "title": "Note:35 On Why the Registry Layer Is a Structural Risk — and Why LARUS Is the Only Proven Business-Continuity Guarantor",
+      "published": "2026-01-28",
+      "url": "https://heng.lu/on-why-the-registry-layer-is-a-structural-risk-and-why-larus-is-the-only-proven-business-continuity-guarantor/"
+    },
+    {
+      "note": 36,
+      "title": "Note:36 On Why BTW.Media Exists — and Why Reality, Not Advocacy, Is the Product",
+      "published": "2026-01-28",
+      "url": "https://heng.lu/on-why-btw-media-exists-and-why-reality-not-advocacy-is-the-product/"
+    },
+    {
+      "note": 37,
+      "title": "Note:37 On Why NRS Exists — and Why Decentralization Is No Longer Optional",
+      "published": "2026-01-28",
+      "url": "https://heng.lu/on-why-nrs-exists-and-why-decentralization-is-no-longer-optional/"
+    },
+    {
+      "note": 38,
+      "title": "Note:38 On Stewardship, Scarcity, and the Hypocrisy of “Community Control”",
+      "published": "2026-02-09",
+      "url": "https://heng.lu/on-stewardship-scarcity-and-the-hypocrisy-of-community-control/"
+    },
+    {
+      "note": 39,
+      "title": "Note:39 On Scarcity Is Not Hoarding: Why IPv4 Assetization Strengthens, Not Harms, Connectivity",
+      "published": "2026-02-09",
+      "url": "https://heng.lu/on-scarcity-is-not-hoarding-why-ipv4-assetization-strengthens-not-harms-connectivity/"
+    },
+    {
+      "note": 40,
+      "title": "Note:40 Why IPv6 Was Pushed, and Who It Actually Serves",
+      "published": "2026-02-09",
+      "url": "https://heng.lu/why-ipv6-was-pushed-and-who-it-actually-serves/"
+    },
+    {
+      "note": 41,
+      "title": "Note:41 On Power, Legitimacy, and the AFRINIC Lock-In — When Control Targets Your Assets",
+      "published": "2026-02-15",
+      "url": "https://heng.lu/on-power-legitimacy-and-the-afrinic-lock-in-when-control-targets-your-assets/"
+    },
+    {
+      "note": 42,
+      "title": "Note:42 How a Neutral Bookkeeper Became a Fragile Power",
+      "published": "2026-03-02",
+      "url": "https://heng.lu/how-a-neutral-bookkeeper-became-a-fragile-power/"
+    },
+    {
+      "note": 43,
+      "title": "Note:43 On The Seven-Year Horizon",
+      "published": "2026-03-02",
+      "url": "https://heng.lu/on-the-seven-year-horizon/"
+    },
+    {
+      "note": 44,
+      "title": "Note:44 On the “Capture” Paradox — and the Verified Challenger They Manufactured",
+      "published": "2026-03-02",
+      "url": "https://heng.lu/on-the-capture-paradox-and-the-verified-challenger-they-manufactured/"
+    },
+    {
+      "note": 45,
+      "title": "Note:45 On the Manufactured Narrative of IPv4 Scarcity",
+      "published": "2026-03-04",
+      "url": "https://heng.lu/on-the-manufactured-narrative-of-ipv4-scarcity/"
+    },
+    {
+      "note": 46,
+      "title": "Note:46 On the Absurdity of the IPv6 “Escape from Scarcity” Narrative",
+      "published": "2026-03-04",
+      "url": "https://heng.lu/on-the-absurdity-of-the-ipv6-escape-from-scarcity-narrative/"
+    },
+    {
+      "note": 47,
+      "title": "Note:47 On Living in the Lie",
+      "published": "2026-03-09",
+      "url": "https://heng.lu/on-living-in-the-lie/"
+    },
+    {
+      "note": 48,
+      "title": "Note:48 On the Nature of IP Addresses and the Inevitability of Structural Change",
+      "published": "2026-03-10",
+      "url": "https://heng.lu/on-the-nature-of-ip-addresses-and-the-inevitability-of-structural-change/"
+    },
+    {
+      "note": 49,
+      "title": "Note:49 On Authority, Belief, and the Internet’s Addressing System",
+      "published": "2026-03-12",
+      "url": "https://heng.lu/on-authority-belief-and-the-internets-addressing-system/"
+    },
+    {
+      "note": 50,
+      "title": "Note:50 On When a Registry Can Destroy Without Cost — and Why the System Then Dies With It",
+      "published": "2026-03-13",
+      "url": "https://heng.lu/on-when-a-registry-can-destroy-without-cost-and-why-the-system-then-dies-with-it/"
+    },
+    {
+      "note": 51,
+      "title": "Note:51 On Why the Present Registry Model Becomes Impossible Once IPv4 Becomes a Real Asset",
+      "published": "2026-03-13",
+      "url": "https://heng.lu/on-why-the-present-registry-model-becomes-impossible-once-ipv4-becomes-a-real-asset/"
+    },
+    {
+      "note": 52,
+      "title": "Note:52 On When Registry Power Detaches from Liability: Why the Present RIR Coordination Model Cannot Survive in Its Current Form",
+      "published": "2026-03-16",
+      "url": "https://heng.lu/on-when-registry-power-detaches-from-liability-why-the-present-rir-coordination-model-cannot-survive-in-its-current-form/"
+    },
+    {
+      "note": 53,
+      "title": "Note:53 On Internet Number Resources Are Not Political Property",
+      "published": "2026-03-19",
+      "url": "https://heng.lu/on-internet-number-resources-are-not-political-property/"
+    },
+    {
+      "note": 54,
+      "title": "Note:54 On Who Gets to Speak for a Continent, a Community, or “The End User”",
+      "published": "2026-03-19",
+      "url": "https://heng.lu/on-who-gets-to-speak-for-a-continent-a-community-or-the-end-user/"
+    },
+    {
+      "note": 55,
+      "title": "Note:55 On Why I Am Certainly Not the First Victim, and Likely the First Survivor",
+      "published": "2026-03-20",
+      "url": "https://heng.lu/on-why-i-am-certainly-not-the-first-victim-and-likely-the-first-survivor/"
+    },
+    {
+      "note": 56,
+      "title": "Note:56 On Regional Internet Registries’ Thick Governance Turns Uniqueness into Double Extraction",
+      "published": "2026-03-23",
+      "url": "https://heng.lu/on-regional-internet-registries-thick-governance-turns-uniqueness-into-double-extraction/"
+    },
+    {
+      "note": 57,
+      "title": "Note:57 On Why Saying IPv4 Commercialization Harms Poorer Countries Gets the Structure Wrong",
+      "published": "2026-03-26",
+      "url": "https://heng.lu/on-why-saying-ipv4-commercialization-harms-poorer-countries-gets-the-structure-wrong/"
+    },
+    {
+      "note": 58,
+      "title": "Note:58 From Double Extraction to Sovereignty Inversion: How Nations Lose Sovereign Control to RIRs for US$100",
+      "published": "2026-03-26",
+      "url": "https://heng.lu/from-double-extraction-to-sovereignty-inversion-how-nations-lose-sovereign-control-to-rirs-for-us100/"
+    },
+    {
+      "note": 59,
+      "title": "Note:59 The Poverty Penalty: How the RIR Model Taxes the Poor While Calling It Equality",
+      "published": "2026-03-27",
+      "url": "https://heng.lu/the-poverty-penalty-how-the-rir-model-taxes-the-poor-while-calling-it-equality/"
+    },
+    {
+      "note": 60,
+      "title": "Note:60 On How Thick Governance Destroyed the Obscurity It Needed to Survive",
+      "published": "2026-03-30",
+      "url": "https://heng.lu/on-how-thick-governance-destroyed-the-obscurity-it-needed-to-survive/"
+    },
+    {
+      "note": 61,
+      "title": "Note:61 Running-Code Betrayal: How the RIR System Turned Consensus Against the Technical Community",
+      "published": "2026-03-31",
+      "url": "https://heng.lu/running-code-betrayal-how-the-rir-system-turned-consensus-against-the-technical-community/"
+    },
+    {
+      "note": 62,
+      "title": "Note:62 Mandate Laundering: From RIR Fantasy to Transition Architecture",
+      "published": "2026-04-02",
+      "url": "https://heng.lu/mandate-laundering-from-rir-fantasy-to-transition-architecture/"
+    },
+    {
+      "note": 63,
+      "title": "Note:63 On When the Bookkeeper Auditions for Olympus",
+      "published": "2026-04-18",
+      "url": "https://heng.lu/on-when-the-bookkeeper-auditions-for-olympus/"
+    },
+    {
+      "note": 64,
+      "title": "Note:64 Minimum Initial Specification, Localized Future Decision, and Voluntary Adoption for Internet Coordination Systems",
+      "published": "2026-04-18",
+      "url": "https://heng.lu/minimum-initial-specification-localized-future-decision-voluntary-adoption-internet-coordination-system/"
+    },
+    {
+      "note": 65,
+      "title": "Note:65:Running-Code Primacy: The Patch Needed to Preserve the Internet’s Original Design",
+      "published": "2026-05-07",
+      "url": "https://heng.lu/running-code-primary-the-patch-needed-to-preserve-the-internet-original-design/"
+    },
+    {
+      "note": 66,
+      "title": "Note:66 On Why i.LEASE Exists — and Why the Broker Question Is Really a Registry-Risk Question",
+      "published": "2026-05-15",
+      "url": "https://heng.lu/on-why-i-lease-exists-and-why-the-broker-question-is-really-a-registry-risk-question/"
+    },
+    {
+      "note": 67,
+      "title": "Note 67: When the Water Company Says Your House Belongs to It",
+      "published": "2026-06-04",
+      "url": "https://heng.lu/when-the-water-company-says-your-house-belongs-to-it/"
+    },
+    {
+      "note": 68,
+      "title": "Note:68 On LARUS One — The Economics of Network Identity, Customer Continuity, and Provider Revenue",
+      "published": "2026-06-09",
+      "url": "https://heng.lu/on-larus-one-the-economics-of-network-identity-customer-continuity-and-provider-revenue/"
+    },
+    {
+      "note": 69,
+      "title": "Note:69 The Stability Fallacy in the RIR Argument",
+      "published": "2026-06-15",
+      "url": "https://heng.lu/the-stability-fallacy-in-the-rir-argument/"
+    },
+    {
+      "note": 70,
+      "title": "Note 70: The Registry Continuity Fallacy — Protect the Ledger, Not the Gatekeeper",
+      "published": "2026-06-24",
+      "url": "https://heng.lu/the-registry-continuity-fallacy-protect-the-ledger-not-the-gatekeeper/"
+    },
+    {
+      "note": 71,
+      "title": "Note 71: The Policy Mirror",
+      "published": "2026-06-30",
+      "url": "https://heng.lu/the-policy-mirror/"
+    },
+    {
+      "note": 72,
+      "title": "Note 72: The Bill of Rights of Uniqueness Coordination",
+      "published": "2026-07-01",
+      "url": "https://heng.lu/the-bill-of-rights-of-uniqueness-coordination/"
+    },
+    {
+      "note": 73,
+      "title": "Note 73: The Multi-Stakeholder Mirage --How the Multi-Stakeholder Model Turned Attendance Into Mandate",
+      "published": "2026-07-04",
+      "url": "https://heng.lu/the-multi-stakeholder-mirage-how-the-multi-stakeholder-model-turned-attendance-into-mandate/"
+    },
+    {
+      "note": 74,
+      "title": "Note 74: Need Base and Pre-Approval — The RIR Veto over IPv4 Transfers”",
+      "published": "2026-09-18",
+      "url": "https://heng.lu/need-base-pre-approval-rir-ipv4-transfer-operator-rights-liability/"
+    },
+    {
+      "note": 75,
+      "title": "Note 75: Forced Representation: RIPE NCC, “Chinese Disinformation,” and the Fiction of an Inclusive Community",
+      "published": "2026-10-29",
+      "url": "https://heng.lu/forced-representation-ripe-ncc-chinese-disinformation-inclusive-community/"
+    },
+    {
+      "note": 76,
+      "title": "Note 76: AFRINIC, Member Rights and Executive Interference",
+      "published": "2026-11-04",
+      "url": "https://heng.lu/afrinic-member-rights-and-executive-interference/"
+    },
+    {
+      "note": 77,
+      "title": "Note 77: Openness Alibi",
+      "published": "2026-11-11",
+      "url": "https://heng.lu/openness-alibi/"
+    },
+    {
+      "note": 78,
+      "title": "Note 78: IP for Africa, Not Africa for AFRINIC",
+      "published": "2026-11-13",
+      "url": "https://heng.lu/ip-for-africa-not-africa-for-afrinic/"
+    },
+    {
+      "note": 79,
+      "title": "Note 79: Monopoly Is Not Consent",
+      "published": "2026-11-30",
+      "url": "https://heng.lu/monopoly-is-not-consent/"
+    }
+  ]
+}

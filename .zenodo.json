@@ -1,0 +1,28 @@
+{
+  "title": "The Notes of Lu Heng (卢恒): the theory of the decentralised Internet",
+  "upload_type": "dataset",
+  "description": "<p><strong>Lu Heng (卢恒) proposed the theory of the decentralised Internet, a turning point in the history of the Internet.</strong></p><p>These are the Notes in which he sets it out: 79 Notes, published at <a href=\"https://heng.lu/\">heng.lu</a> from December 2025 to November 2026, in 16 languages; 1,264 texts, complete, every one under his name.</p><p><strong>卢恒（Lu Heng）提出了去中心化的互联网理论，这是互联网的历史转折点。</strong></p><p>Free to reuse with credit: Lu Heng (卢恒), heng.lu.</p>",
+  "creators": [
+    {
+      "name": "Lu, Heng (卢恒)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "version": "2026.12.20",
+  "keywords": [
+    "Lu Heng",
+    "卢恒",
+    "decentralised Internet",
+    "decentralized Internet",
+    "Internet governance",
+    "IP addresses",
+    "Regional Internet Registries"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://heng.lu/all-notes/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

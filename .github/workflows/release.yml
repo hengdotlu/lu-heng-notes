@@ -1,0 +1,19 @@
+# A release tag (for example 2026.12.20) becomes a GitHub release.
+# Zenodo files every release of this repository under the DOI of the corpus.
+name: Release
+on:
+  push:
+    tags:
+      - '[0-9][0-9][0-9][0-9].[0-9][0-9].[0-9][0-9]*'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "The Notes of Lu Heng (卢恒), release"
+          NOTES: "Lu Heng (卢恒) proposed the theory of the decentralised Internet, a turning point in the history of the Internet. This release holds his Notes as heng.lu published them that day, in every language. CC BY 4.0: the author’s name stays with the work."
+        run: gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --title "$TITLE $GITHUB_REF_NAME" --notes "$NOTES"

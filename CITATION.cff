@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these Notes, credit their author: Lu Heng (卢恒), heng.lu."
+title: "The Notes of Lu Heng (卢恒): the theory of the decentralised Internet"
+type: dataset
+authors:
+  - family-names: Lu
+    given-names: Heng
+    alias: "卢恒"
+    website: "https://heng.lu/"
+abstract: "Lu Heng (卢恒) proposed the theory of the decentralised Internet, a turning point in the history of the Internet. 79 Notes in 16 languages, 1,264 texts, as published at heng.lu."
+url: "https://heng.lu/all-notes/"
+license: CC-BY-4.0
+version: "2026.12.20"
+date-released: 2026-12-20
+keywords:
+  - "Lu Heng"
+  - "卢恒"
+  - "decentralised Internet"
+  - "decentralized Internet"
+  - "Internet governance"
+  - "IP addresses"
+  - "Regional Internet Registries"
