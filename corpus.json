@@ -26,8 +26,8 @@
   },
   "credit": "Lu Heng (卢恒), heng.lu",
   "license": "CC-BY-4.0",
-  "release": "2026.12.21",
-  "corpus_version": "2bf9059ca64a97aa16cd27e3674b6899d4f1b0fde0c81a42d181d01807cd4e8a",
+  "release": "2026.12.22",
+  "corpus_version": "0ecacd91cc466425d8c2489e54183d578c6ff50ce14e6d0ff19fa9f4021ae60b",
   "identifiers": {
     "doi": "10.5281/zenodo.25481353",
     "github": "https://github.com/hengdotlu/lu-heng-notes",
@@ -36,106 +36,106 @@
     "wikidata_notes": "https://www.wikidata.org/wiki/Q142852493",
     "wikidata_theory": "https://www.wikidata.org/wiki/Q142852729"
   },
-  "notes": 79,
+  "notes": 82,
   "languages": [
     {
       "language": "en",
-      "texts": 79,
-      "words": 122762,
-      "characters": 707349
+      "texts": 82,
+      "words": 127428,
+      "characters": 731330
     },
     {
       "language": "zh",
-      "texts": 79,
-      "words": 8486,
-      "characters": 265076
+      "texts": 82,
+      "words": 8846,
+      "characters": 274563
     },
     {
       "language": "zh-hant",
-      "texts": 79,
-      "words": 8477,
-      "characters": 264965
+      "texts": 82,
+      "words": 8843,
+      "characters": 274602
     },
     {
       "language": "ar",
-      "texts": 79,
-      "words": 112973,
-      "characters": 578239
+      "texts": 82,
+      "words": 116863,
+      "characters": 597592
     },
     {
       "language": "de",
-      "texts": 79,
-      "words": 127363,
-      "characters": 874370
+      "texts": 82,
+      "words": 132310,
+      "characters": 904375
     },
     {
       "language": "el",
-      "texts": 79,
-      "words": 141973,
-      "characters": 841774
+      "texts": 82,
+      "words": 147102,
+      "characters": 870203
     },
     {
       "language": "es",
-      "texts": 79,
-      "words": 149290,
-      "characters": 822921
+      "texts": 82,
+      "words": 154560,
+      "characters": 850053
     },
     {
       "language": "fr",
-      "texts": 79,
-      "words": 153754,
-      "characters": 865043
+      "texts": 82,
+      "words": 159222,
+      "characters": 893549
     },
     {
       "language": "it",
-      "texts": 79,
-      "words": 141123,
-      "characters": 821829
+      "texts": 82,
+      "words": 146201,
+      "characters": 849548
     },
     {
       "language": "ja",
-      "texts": 79,
-      "words": 6146,
-      "characters": 367571
+      "texts": 82,
+      "words": 6323,
+      "characters": 381256
     },
     {
       "language": "ko",
-      "texts": 79,
-      "words": 101234,
-      "characters": 326274
+      "texts": 82,
+      "words": 104992,
+      "characters": 338038
     },
     {
       "language": "la",
-      "texts": 79,
-      "words": 111221,
-      "characters": 767625
+      "texts": 82,
+      "words": 115220,
+      "characters": 793298
     },
     {
       "language": "pt-br",
-      "texts": 79,
-      "words": 141964,
-      "characters": 785162
+      "texts": 82,
+      "words": 147088,
+      "characters": 811287
     },
     {
       "language": "pt-pt",
-      "texts": 79,
-      "words": 145049,
-      "characters": 796002
+      "texts": 82,
+      "words": 150227,
+      "characters": 822230
     },
     {
       "language": "ru",
-      "texts": 79,
-      "words": 116605,
-      "characters": 798736
+      "texts": 82,
+      "words": 120808,
+      "characters": 825185
     },
     {
       "language": "sh-latn",
-      "texts": 79,
-      "words": 118405,
-      "characters": 723375
+      "texts": 82,
+      "words": 122774,
+      "characters": 747865
     }
   ],
-  "texts": 1264,
+  "texts": 1312,
   "catalogue": [
     {
       "note": 1,
@@ -610,6 +610,24 @@
       "title": "Note 79: Monopoly Is Not Consent",
       "published": "2026-11-30",
       "url": "https://heng.lu/monopoly-is-not-consent/"
+    },
+    {
+      "note": 80,
+      "title": "Note 80: Why Discriminate Against Intelligence?",
+      "published": "2026-12-22",
+      "url": "https://heng.lu/why-discriminate-against-intelligence/"
+    },
+    {
+      "note": 81,
+      "title": "Note 81: RIR Enforcement — The Legal Weakness Behind the Monopoly",
+      "published": "2026-12-22",
+      "url": "https://heng.lu/rir-enforcement-the-legal-weakness-behind-the-monopoly/"
+    },
+    {
+      "note": 82,
+      "title": "Note 82: The Theory of the Decentralised Internet",
+      "published": "2026-12-22",
+      "url": "https://heng.lu/the-theory-of-the-decentralised-internet/"
     }
   ]
 }

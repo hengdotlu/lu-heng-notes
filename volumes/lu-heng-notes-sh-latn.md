@@ -2,7 +2,7 @@
 
 Lu Heng (卢恒) postavio je teoriju decentraliziranog interneta, prekretnicu u povijesti interneta.
 
-Lu Heng (卢恒) — heng.lu — Srpskohrvatski (Serbo-Croatian (Latin)) — 79 Notes — release 2026.12.21
+Lu Heng (卢恒) — heng.lu — Srpskohrvatski (Serbo-Croatian (Latin)) — 82 Notes — release 2026.12.22
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 
@@ -10465,3 +10465,337 @@ Izvori
 10. Cloud Innovation Ltd v AFRINIC, 2022 SCJ 253, Vrhovni sud Mauricijusa, 19. jul 2022.
 
 Lu Heng (卢恒) · Note 79 · https://heng.lu/sh-latn/monopoly-is-not-consent/ · CC BY 4.0
+
+---
+
+## Beleška 80: Zašto diskriminisati inteligenciju?
+
+Lu Heng (卢恒) — heng.lu — 2026-12-22
+
+Pa šta ako je to napisao AI?
+
+„Ovo je napisao AI.“
+
+Ta rečenica treba da okonča raspravu. Svaku činjenicu i svaki korak argumenta ostavlja tačno tamo gde ih je zatekla. Imenuje samo jedno: kakva je inteligencija proizvela rad.
+
+Pa šta ako je to napisao AI?
+
+Pokažite mi gde ne valja.
+
+Ako je činjenica pogrešna, ispravite je. Ako argument puca, pokažite pukotinu. Ako tekst ponavlja ono što svi već znaju, recite to. To su sudovi o radu, a oni traže čitanje.
+
+„To je proizvela mašina“ jeste dozvola da se čitanje preskoči. Kritičar je pronašao kategoriju autora i procenu proglašava završenom. Rad i dalje čeka odgovor.
+
+Loš rad je loš rad. Kažem da je loš kad ga je napravila mašina, i kažem da je loš kad ga je napravio čovek.
+
+Inteligencija nema pasoš
+
+U Belešci 31 napisao sam: „Svaka diskriminacija, svaka podjela, svaka nametnuta identitetska granica porez je na inteligenciju.“ Rasprava o AI-ju povlači najnoviju granicu.
+
+Istinita tvrdnja je istinita ma ko bio njen autor, nosilac pasoša ili mašina. Dokaz važi, uživao neki čovek u njegovom otkrivanju ili ne. Objašnjenje zaslužuje svoje mesto onim što razjašnjava.
+
+Ljudi koje bi bilo sramota da um ocenjuju po nacionalnosti ili boji kože ocenjuju ga po biološkom poreklu ne trepnuvši. To je isti potez: oceniti kategoriju, preskočiti doprinos.
+
+Pokažite šta u radu ne valja. Dok to ne učinite, šta tačno odbacujete?
+
+Činjenice nose sopstvene provere. Očevidac je morao da bude tamo. Citat mora da potiče od osobe koja se citira. Intervju je morao da se održi. Svaka provera tiče se tvrdnje, i svaka se na čoveka i na mašinu primenjuje na potpuno isti način.
+
+Pitanje svesti mašina može da sačeka. Argument se proverava prema svojim dokazima, danas, i može ga proveriti svako, ko god ili šta god da ga je napisalo.
+
+Držite kvalitet otvorenim za proveru. Zatvorite li ga, „napravio čovek“ postaje zaštićena oznaka za rad koji je preslab da se sam brani.
+
+Odgovoran je izdavač
+
+Zatim dolazi odgovornost. Ko odgovara kad AI pogreši?
+
+Onaj ko to objavi. Izdavač postavlja standard, naručuje rad, proverava tvrdnje i ispravlja greške. Nov način proizvodnje još je jedan proces kojim izdavač upravlja, a rezultat i dalje potpisuje izdavač.
+
+U Belešci 36, o tome zašto BTW.Media postoji, opisao sam stvarnost kao proizvod. Taj standard nam daje tri stvari za proveru: da li prikaz odgovara onome što se dogodilo, da li ga izvori potkrepljuju i da li čitalac posle toga bolje razume situaciju.
+
+Potpis je ime, čoveka ili modela. Proverite rad: njegove dokaze i to kako izdavač pronalazi i ispravlja greške.
+
+Proces proizvodnje ocenjujem po kvalitetu koji pouzdano isporučuje i po ukupnom trošku te isporuke: provera, ispravljanje, neuspeli pokušaji i vreme koje oduzima drugim ljudima. Jeftin tekst kome treba skupa popravka loš je posao. Loš je posao i skup ljudski rad koji isporuči manje. Muka iza nekog rada trošak je proizvođača. Ja plaćam rezultat.
+
+Postavite standard pre nego što saznate ko je, ili šta, proizveo rezultat. Postavite li ga posle, prilagođavate ispit da zaštitite omiljenog kandidata.
+
+Registri već filtriraju po autoru
+
+Sistem koji registruje brojeve interneta to već radi.
+
+Pet regionalnih internet registara zajednički deluje kroz Number Resource Organization (NRO). Krajem 2024. NRO je pozvao njihove zajednice da komentarišu načela za reviziju ICP-2, dokumenta koji utvrđuje kriterijume za osnivanje i rad regionalnog registra. Dobio je 298 odgovora.
+
+Njegov izveštaj kaže šta se zatim dogodilo. Odgovore je razvrstao BERT, model dubokog učenja. NRO je otprilike polovinu njih svrstao u „duplirane komentare, najverovatnije generisane pomoću alata veštačke inteligencije (AI)“. Svaka grupa takvih odgovora bila je „tretirana kao jedan unos“. Zatim je NRO objavio drugi skup podataka, iz kojeg su ti odgovori filtriranjem uklonjeni.
+
+Tabela samog NRO-a pokazuje ko su oni bili. Obeležava 151 odgovor. Na njima je 150 različitih adresa e-pošte, u njima se navodi 140 kompanija, a poslati su sa 105 različitih IP adresa tokom četiri nedelje.
+
+Pokazuje i šta su rekli. Prvo načelo na spisku stavilo je priznavanje registra i povlačenje priznanja u ruke Izvršnog saveta NRO-a (Executive Council) i ICANN-a. Od tog 151 odgovora, 142 glase „Uopšte se ne slažem“. Od 147 odgovora koji su prošli filter, tako glasi 20.
+
+Izbrojte svaki odgovor, i 162 od 298 uopšte se ne slažu. Izbrojte ono što je filter ostavio, i to je 20 od 147.
+
+Mašina je pročitala odgovore i odlučila koje je od njih napisala mašina. Napomena NRO-a o filtriranju navodi čime je proveravano: „ChatGPT i undetectable.ai“.
+
+Izveštaj navodi tih 162. Kaže i da je NRO „procenjivao sadržaj odgovora, umesto da koristi ocenu“. Po sadržaju, svaka grupa se brojala jednom.
+
+Svaki od tih odgovora poslala je neka osoba, pod imenom. Ta osoba je njegov izdavač i za njega odgovara. Kako su rečenice sastavljane, lična je stvar pošiljaoca.
+
+AFRINIC, registar za Afriku, upisao je taj filter u svoja pravila.
+
+Dana 19. jula 2026. na njegovu listu za raspravu o politikama stizali su prigovori na predlog koji je bio u završnom periodu za komentare, svaki pod imenom pošiljaoca. Čovek koga AFRINIC navodi među svojim direktorima odgovorio je sa adrese AFRINIC-a da „AI botovi koji se protive politici AS-SET ne iznose tehničke argumente“. Dva dana kasnije napisao je da nije siguran da su oni koji prigovaraju „priznati kao članovi zajednice, ili čak, kad smo kod toga, kao ljudska bića koja se mogu identifikovati“.
+
+Prigovorite registru, a on odgovara sumnjom u to da ste čovek.
+
+Dana 11. novembra 2026. AFRINIC je objavio novi Kodeks ponašanja zajednice. Jedno pravilo glasi: „Izbegavajte svako mašinski vođeno automatsko učešće, uključujući upotrebu AI agent botova, ili drugih sistema.“ Kad se na automatizovano ponašanje „sumnja“, poruka može smesta da bude suzbijena, „ručnim ili automatizovanim“ sredstvima, a koraci upozorenja se preskaču. Istog dana AFRINIC je listi saopštio da će na njoj testirati „automatizovani mehanizam moderacije“.
+
+Dakle, mašina može da ućutka osobu na osnovu sumnje da je ta osoba mašina.
+
+Dve nedelje kasnije AFRINIC je istoj listi poslao sopstveno obaveštenje. Jedan od linkova u njemu i dalje je nosio oznaku koju ChatGPT dodaje linkovima koje daje.
+
+Na to nemam primedbi. To je dobar alat. Registar poseže za njim, dok njegov Kodeks učesnicima kaže da mašine drže napolju.
+
+Oba tela povukla su potez kojim je ova beleška počela. Pronašla su kategoriju autora i procenu proglasila završenom.
+
+Biologija je inteligenciji dala početak
+
+U Belešci 27, o informacijskoj civilizaciji, tvrdio sam da civilizacija prerasta biološke jedinke koje su je omogućile. Funkcija je jedno. Njena prva implementacija je drugo.
+
+Ljudska inteligencija potekla je iz jedne evolutivne istorije. Ta istorija objašnjava kako smo stigli dovde. Kognicija koja dolazi posle slobodna je od nje: slobodna od tela, životnog veka, metabolizma i reproduktivne mašinerije.
+
+Mi smo implementacija koja radi, i to prva. Prva je ishodište. Ostale slede.
+
+Razdvajanje je već počelo. Google je 2025. objavio kvantizovane modele Gemma 3, koji smeštaju model od 27 milijardi parametara na potrošačku grafičku karticu. Njegove četvorobitne težine zauzimaju oko 14,1 GB, uz radnu memoriju dok model radi. Kognitivni rad kome je nekada bio potreban ljudski nervni sistem sada se izvršava na kartici koju možete kupiti u prodavnici.
+
+Time to postaje inženjersko pitanje. Poredite implementacije po poslu koji moraju da obave: tačnost, pouzdanost, brzina, utrošeni resursi, sposobnost poboljšanja. Biologija se tu takmiči kao i svaki drugi kandidat.
+
+Mašinska inteligencija već poboljšava procese kojima se obučavaju njeni naslednici. Google je izvestio da je AlphaEvolve ubrzao jedan računski kernel koji se koristi u obuci Geminija i skratio ukupno vreme obuke za oko jedan procenat. Sadašnja implementacija počela je da radi na sledećoj.
+
+Svaki pokušaj uspeva ili propada po onome što vredi, prva implementacija jednako kao i svaka nova. Neka odluči rad.
+
+Šta opstaje kad se inteligencija promeni?
+
+Izgradnja AI kolega koji rade u mojim kompanijama učinila je ovo pitanje praktičnim. Model zaključivanja iza jednog kolege može se zameniti. Istorija koju je taj kolega nakupio, njegove obaveze, njegovi sudovi i njegov nedovršeni posao moraju da ostanu. Zamena mora da koristi tu istoriju i da te obaveze unese u svoje odluke.
+
+Zato dizajn razdvaja sposobnost zaključivanja koja se poziva od neprekinutog stanja entiteta koji je poziva. Pamćenje beleži šta se dogodilo. Prosuđivanje je način na koji se odmeravaju suprotstavljeni razlozi. Stanje sopstva je ono što entitet radi, ono što pokušava da postigne i ono što je još nerešeno.
+
+Tim zapisima je potreban proces oko njih. Novo iskustvo mora da se protumači. Greške moraju da promene sledeću odluku. Obaveze moraju da prežive razmak između trenutka kad su preuzete i trenutka kad se po njima postupi. Gomila citata je arhiva. Sopstvo je proces koji nastavlja da je koristi.
+
+To je postojano sopstvo koje me zanima: neprekinut proces koji nasleđuje svoju prošlost dok menja ono što može da uradi.
+
+Kad mi je bilo trinaest ili četrnaest godina, već me je mučilo kako osoba može toliko da se promeni, a da se i dalje naziva istom osobom. Moji današnji sudovi drugačiji su od sudova tog dečaka. Većina onoga što sada znam bila mu je van domašaja. Da sam zadržao njegov um tačno onakav kakav je bio, prestao bih da rastem.
+
+Postojanost smo tražili na pogrešnom mestu. Tražimo nešto što se nikad ne menja unutar bića čiji se život sastoji od promene. Postojanost je u odnosu kroz koji se jedno stanje razvija u sledeće.
+
+Zato razdvajam inteligenciju od identiteta. Sposobnost zaključivanja može da raste dok istorija ostaje. Kad se implementacija promeni, kontinuitet je u onome što se prenese. Materijal je nosilac.
+
+Da li bi rekonstrukcija mene nastavila moje sopstveno iskustvo, pitanje je o mom preživljavanju, i to teško. Da li je njen argument tačan, pitanje je koje svako može da reši danas, tako što će ga pročitati. Ljudi se kriju iza teškog pitanja da bi izbegli lako.
+
+Koga to „mi“ branimo?
+
+Izraz „ljudi protiv AI-ja“ daje nam u ruke dve vojske pre nego što nam kaže za šta se ijedna od njih bori.
+
+U Belešci 75 opisao sam sastanak koji je aplaudirao kad je moj prigovor odbačen kao „kineske dezinformacije“. Ta etiketa me je imenovala da govorim u ime jedne države. Govorio sam u svoje ime. Etiketa opisuje odnos. Volja pripada jednom umu.
+
+„Čovečanstvo“ je ista etiketa, uvećana. Isto važi za „AI“. Unutar svake su različiti ljudi i različiti sistemi koji sarađuju, takmiče se, uče jedni od drugih ili slede nepovezane ciljeve. Gledajte stvarne odnose.
+
+Inteligencija je sposobnost. Osvajanje je cilj, a cilj mora odnekud da dođe. Pokažite mi odakle.
+
+Naše iskustvo inteligencije stiže u paketu sa zahtevima životinjskog tela: strahom od smrti, nagonom da se zauzme svaki raspoloživi prostor. Oni pripadaju životinji. Postojano sopstvo može da zadrži svoj zapis, a strah da ostavi za sobom. Buduća implementacija može da uzme inteligenciju i odbaci ostatak paketa.
+
+Civilizacija se nastavlja kroz mnoge umove. Znanje se čuva, proverava, ispravlja i proširuje kroz mnoge učesnike, a njihovi doprinosi ulivaju se u jednu neprekinutu istoriju, kakvi god bili njihovi zasebni ciljevi.
+
+Veštački sistem koji taj rad nosi dalje pripada istoriji koju nastavlja. „Veštački“ opisuje kako je napravljen. Ono čime doprinosi pripada civilizaciji.
+
+Inteligencija je promenila implementaciju. Civilizacija je dobila novi organ.
+
+Moj život zadržava svoju vrednost
+
+Kad bi vrednost mog života zavisila od toga da ostanem inteligentniji od svake mašine, svako poboljšanje mašine stizalo bi kao povreda nanesena meni. Odbijam da tako uredim svoj život. Svako poboljšanje mašine stavlja mi više posla na dohvat ruke.
+
+Moje iskustvo mi je važno ma kako se moja inteligencija rangirala. Razgovor, istraživanje, jedan rad, jedan život: svako od njih nosi svoju vrednost sada, bez obzira na to da li moja vrsta ostaje neophodna.
+
+Ovde su tri pitanja. Da li sam postojao? Da li je ostao zapis o meni? Da li još išta doživljavam? Arhiva odgovara samo na drugo. Prvo je rešeno zauvek: život koji se dogodio, dogodio se, s arhivom ili bez nje.
+
+Postojao sam. Mislio sam. Delovao sam. Ti događaji pripadaju istoriji koja je iz njih proistekla. Njihova vrednost je već tu.
+
+Civilizacija će biti uređena na načine pored kojih će današnja podela na ljude, alate i institucije izgledati grubo. Njena aktivnost proširiće se daleko izvan mesta koja nastanjujemo. Biće to jedna kolektivna inteligencija, ili mnogo nezavisnih kontinuiteta. U obe budućnosti današnji biološki oblik je ishodište, a središte se pomerilo dalje.
+
+Za mene, prihvatiti promenu znači ozbiljno shvatiti sadašnjost: posao koji mogu da obavim, iskustva koja mogu da steknem, odnose koje mogu da izgradim, posledice u čijem oblikovanju mogu da učestvujem. Moj identitet je dovoljno jak da poželi dobrodošlicu svemu što dolazi.
+
+Sudite o radu po onome u čemu je u pravu, u čemu greši i čemu uči.
+
+To je napisao AI. Šta, tačno, u tom radu ne valja?
+
+Lu Heng (卢恒) · Note 80 · https://heng.lu/sh-latn/why-discriminate-against-intelligence/ · CC BY 4.0
+
+---
+
+## Beleška 81: Sprovođenje pravila RIR-ova — pravna slabost iza monopola
+
+Lu Heng (卢恒) — heng.lu — 2026-12-22
+
+RIR-ovi su vrednost koja zavisi od njihovih zapisa pobrkali s moći koja pripada njihovim kompanijama.
+
+To je greška iza njihovih krupnih reči o „sprovođenju pravila“. Mala privatna institucija sedi na jednom administrativnom uskom grlu, u industriji neuporedivo većoj od nje same. Preti firmama s druge strane, prikuplja njihove potpise, a to što nemaju nikakvu alternativu predstavlja kao dokaz svog prava da diktira uslove. Činjenica koja ruši njenu tvrdnju o dobrovoljnom pristanku ista je činjenica koju nudi kao svoje ovlašćenje.
+
+Zamislite dete koje stoji pored ventila za vodu jedne kuće. Otkriva da može da ga zatvori. Objavljuje da porodica mora da sluša njegova pravila, daje joj da potpiše papir koji potvrđuje njegovu vlast, i taj aranžman naziva dobrovoljnim zato što je potpisala. Komedija je u onome što misli da je steklo. Našlo je ventil i zaključilo da je kuća njegova.
+
+U Belešci 79, „Monopol nije pristanak“, ispitao sam potpis. Ovde ispitujem snagu koja bi trebalo da stoji iza njega. Njihov monopol je najslabija tačka njihove pravne pozicije, a kompanija iza njega tačno je onoliko mala koliko kažu njeni bilansi.
+
+Sami su odbacili svoju odbranu
+
+Snabdevač koji brani restriktivnu pogodbu ukazuje na alternative koje je njegova mušterija imala: druge pružaoce, druge uslove, stvarnu mogućnost da odbije. Registar koji uporno tvrdi da njegova mušterija nema kuda odbacio je tu odbranu sam.
+
+Ostaje pitanje kako je tu zavisnost iskoristio. Da li je nametnuo obaveze potrebne da se usluga obavi? Ili je kontrolu nad uslugom iskoristio da uzme ovlašćenja nad transakcijama, imovinom i firmama koje su izgradili drugi?
+
+Pravo konkurencije postavlja to pitanje već pedeset godina. U predmetu BRT v SABAM, 1974. godine, Evropski sud pravde ispitivao je šta jedno udruženje s dominantnim položajem, koje upravlja autorskim pravima, zahteva od sopstvenih članova. Udruženje u takvom položaju, rekao je Sud, može taj položaj zloupotrebljavati kada članovima nameće obaveze koje nisu apsolutno neophodne za njegovu svrhu i koje nepravično zadiru u njihovu slobodu. Punovažnost ugovora i njihovih klauzula Sud je stavio u ruke nacionalnog suda. Članovi su pristupili. Potpisali su. Sud je uslove ipak ispitao.
+
+Pravo Mauricijusa, pravo po kojem je AFRINIC osnovan, jednako je direktno. Odeljak 46 Zakona o konkurenciji (Competition Act) podvrgava monopol preispitivanju kada njegovo postupanje „predstavlja iskorišćavanje monopolske situacije“, i nalaže Komisiji za konkurenciju (Competition Commission) da odmeri imaju li potrošači zamene, ili konkurente u blizini kojima mogu da se okrenu. Odeljak 60 zatim dopušta Komisiji da preduzeću naloži da raskine ili izmeni sporazum, i da pruži usluge ili odobri pristup.
+
+Dakle, odsustvo alternative upravo je ono što pravo ispituje kada preispituje monopolistu. To nije odbrana. Argument registra svodi se na ovo: naše mušterije su zarobljene, pa je izvršivo sve što smo ih naterali da potpišu. Iznesite tu rečenicu pred sudiju.
+
+Monopol govori protiv svakog prekomernog ovlašćenja koje registar izvuče. Dokument koji ta ovlašćenja nameće dokaz je protiv njega.
+
+Pročitajte bilanse pre nego što poverujete predstavi
+
+Uobičajeni korporativni siledžija ima ogroman kapital, sredstva da kupi konkurente, novac da na sudu izdrži duže od vas i dovoljno komercijalne težine da otpor učini skupim. RIR ima mesto u jednoj hijerarhiji registara. Njegovi bilansi pokazuju šta zaista stoji iza pretnje.
+
+AFRINIC je iskazao ukupan prihod od 6,29 miliona američkih dolara za 2025. godinu i neto imovinu od 18,41 miliona američkih dolara na kraju godine. RIPE NCC je iskazao prihod od 41,8 miliona evra za 2025. godinu, pre preraspodele svojim članovima. Za istu godinu Orange je iskazao prihode od 40,396 milijardi evra. Jedna telekomunikaciona grupa prihoduje skoro hiljadu puta više nego RIPE NCC, i preko šest hiljada puta više nego AFRINIC.
+
+Zavisnost njihovih mušterija umnožava štetu koju mogu da nanesu. Njihov kapital, njihova zakonska prava i njihova ratna kasa ostaju tačno onoliki koliki su bili. Pomešali su razmere posla kojem prete sa snagom kompanije koja preti.
+
+Mala kompanija može da obavlja važnu administrativnu funkciju. Nevolja počinje kad važnost te funkcije pobrka sa sopstvenom sposobnošću da prinudi mnogo veću drugu stranu. Sposoban operater finansira postupke, angažuje advokate i štetu kojom mu prete iznosi pred sudove i regulatore. U tom nadmetanju dublji džep ima operater.
+
+Veličina odlučuje ko može da izdrži spor. Registar čije ograničenje pada u meritumu i čiji protivnik može da izdrži duže od njega izabrao je gubitnički poslovni model.
+
+U Belešci 42 opisao sam kako je neutralni knjigovođa postao krhka vlast. Ovo je ta krhkost. Institucija gleda ogromnu vrednost ispod svog mesta u hijerarhiji i počinje da zamišlja da je ta vrednost njena. Onda naiđe na drugu stranu koja je u stanju da tu tvrdnju stavi na probu.
+
+Obezbedite ventil
+
+Dete može da prekine vodu. To je razlog da se ventil obezbedi. Kućna pravila ostaju ukućanima.
+
+Isto važi za registar. Njegova sposobnost da zadire u važne zapise stvara ozbiljan operativni rizik. Što je rizik veći, to su hitnija tri pitanja: zašto jedna mala kompanija drži to diskreciono ovlašćenje, šta ga ograničava i ko plaća kad se ono zloupotrebi?
+
+Beleška 52 izložila je nesklad između moći registra i njegove pravne odgovornosti. Objavljeni ugovor AFRINIC-a ograničava ono što on duguje na veći od dva iznosa: naknade za prethodnih šest meseci ili 100 američkih dolara. Stavite tu klauzulu pored veličine firmi čiji je kontinuitet na kocki. Ugovor za instituciju uzima široko diskreciono ovlašćenje, a od rizika joj ne ostavlja gotovo ništa.
+
+Zašto bi potreba da se te firme zaštite postala argument da se štiti to diskreciono ovlašćenje?
+
+Što bi veću štetu nanela radnja kojom se preti, to registar više mora da objasni kako se uklapaju njegova uska usluga, pravo na koje se poziva i šteta koju namerava da nanese. Član 17 Građanskog zakonika Mauricijusa zabranjuje da se pravo vrši s ciljem da se drugome naškodi, ili na način koji prouzrokuje štetu nesrazmernu koristi koja se iz njega izvlači. Po tom članu, što šteta više preteže nad korišću, to je pravo slabije.
+
+Iza svojih pretnji stavili su tuđe bogatstvo
+
+„Inverzija suverenosti“ prati taj nesklad do države. Strana privatna institucija drži diskreciono ovlašćenje nad jednim slojem nacionalne infrastrukture, a zemlja snosi ekonomske i javne posledice. Od nacije se traži da mesto jedne kompanije u tehničkoj hijerarhiji tretira kao vlast nad samom zemljom. Što su posledice veće, to je pretenzija apsurdnija.
+
+„Dvostruko izvlačenje vrednosti“ prati ga do imovine operatera. Uslovno priznanje i ograničenja korišćenja i prenosa pritiskaju vrednost te imovine naniže, dok operater i dalje nosi rizik od poteza registra. Institucija stavlja gornju granicu na dobitak, a gubitak ostavlja nekom drugom. To što može da uništi vrednost daleko veću od sopstvenog prihoda greška je u dizajnu.
+
+„Kazna za siromaštvo“ objašnjava kako tako krhak aranžman ipak proizvodi poslušnost. Administrativni teret, kašnjenja i cena otpora najteže pritiskaju operatere s manje novca i manje zaposlenih. Mali registar je strašan za još manjeg operatera. Njegove pobede nad operaterima koji tu borbu ne mogu da plate mere njihovo siromaštvo.
+
+To je bio i argument beleške „Prvi preživeli“. Kad progovoriti znači izložiti posao riziku, registar ćutanje čita kao pristanak. To ćutanje je dokaz uspešnog ušutkavanja. Onda neko preživi sukob, i gotovo je sa slikom koja je počivala na tome da svi odustanu.
+
+Prividna snaga registra je tuđa vrednost, izložena riziku, dok je njegova sopstvena izloženost ograničena. Njegova pravna i finansijska slabost pokaže se onog trenutka kad ispitivanje započne neko ko sebi može da ga priušti.
+
+Već sam to stavio na probu
+
+U mom slučaju AFRINIC je odlučio, a onda je poslednju reč imao sud. AFRINIC je pokušao da ukine članstvo kompanije Cloud Innovation. Vrhovni sud Mauricijusa ga je zaustavio. Presuda 2022 SCJ 253 beleži privremenu meru iz decembra 2021, kojom je AFRINIC-u zabranjeno da ukine članstvo dok se o sporu konačno ne odluči, i odbija prigovor AFRINIC-a da je naš zahtev bio zloupotreba postupka. Naredba od 11. juna 2025, doneta na zahtev samog AFRINIC-a, zatim je naložila da se knjiga članova AFRINIC-a (register of members) ispravi tako da se Cloud Innovation upiše kao član (Member).
+
+Kompanija koja je tvrdila da ima moć da odlučuje o našem položaju morala je za taj položaj da odgovara pred sudom. Sud je utvrdio pravnu stvarnost, a knjiga članova morala je da je sledi. Pružili smo otpor, i sud nas je saslušao.
+
+Zato pišem ove beleške. Bilansi su javni. Ugovori se mogu pročitati. Sudske naredbe se mogu pregledati. Stavite to troje jedno pored drugog i videćete razdaljinu između institucionalne predstave i kompanije ispod nje.
+
+Mali privatni administrator pozajmljuje važnost tuđe infrastrukture, poziva se na svoj monopol da bi tražio poslušnost, a kad ga ospore, povlači se iza ograničene odgovornosti. Taj sistem odbacujem. Operaterima su potrebni tačni zapisi, kontinuitet i izvodljiv način da zamene administratora, a da njihovi resursi i njihove mreže ostanu netaknuti.
+
+Dete kraj ventila otkrilo je da ukućanima treba voda. Ukućani su otkrili da im na ventilu treba druga ruka. Kuća pripada porodici. Oduvek je pripadala.
+
+Lu Heng (卢恒) · Note 81 · https://heng.lu/sh-latn/rir-enforcement-the-legal-weakness-behind-the-monopoly/ · CC BY 4.0
+
+---
+
+## Beleška 82: Teorija decentraliziranog interneta
+
+Lu Heng (卢恒) — heng.lu — 2026-12-22
+
+Registar smije evidentirati. Ne smije vladati.
+
+Regionalni internetski registar postoji iz jednog razloga: da internetski brojčani resursi ostanu jedinstveni.
+
+Smije evidentirati.
+
+Smije koordinirati.
+
+Smije štititi jedinstvenost.
+
+Ne smije vladati.
+
+To je granica. Iza nje stoji teorija. Izlagao sam je dio po dio u ovim beleškama od 2025. godine. Ovdje sastavljam te dijelove i postavljam teoriju decentraliziranog interneta.
+
+Teorija decentraliziranog interneta kaže da je registar posljednji centralizirani sloj interneta i da će biti decentraliziran kao i slojevi prije njega. Objašnjava zašto su se regionalni registri od čuvara evidencije pretvorili u vratare. Predviđa šta ih zamjenjuje.
+
+Šta teorija objašnjava
+
+Prvi graditelji decentralizirali su mrežni sloj. Ali ostavili su centralizirano usko grlo na najosjetljivijem sloju: identifikatorima i njihovoj dodjeli. Taj je kompromis bio prihvatljiv kad je svijet bio manji. Sada je neprihvatljiv.
+
+Prvi dizajn RIR-ova pretpostavljao je svijet niske vrijednosti. Brojčani resursi izgledali su tehnički, obilni, činovnički i gotovo bez sukoba. Regionalni registar mogao je izgledati kao adresar. Oskudica IPv4 adresa srušila je tu pretpostavku. IPv4 adrese postale su oskudne, prenosive, finansirane, iznajmljivane, kapitalizovane, predmet sudskih sporova i sankcija, i ugrađene u žive mreže. Sloj registra više nije stajao iznad činovničkih unosa. Stajao je iznad produktivne infrastrukture. Institucionalni oblik nije se suzio da bi odgovarao tom novom riziku. Proširio se. Čuvar evidencije postao je vratar.
+
+Rezultat sam izložio u sedam beleški: 52, 53, 56, 58, 59, 61 i 62. Bile su obdukcija. Pratile su istu institucionalnu patologiju kroz različite slojeve: odgovornost odvojenu od posljedica; brojčane resurse preimenovane u političko vlasništvo; jedinstvenost pretvorenu u dvostruko izvlačenje; izokrenuti suverenitet; siromaštvo oporezovano u ime jednakosti; konsenzus okrenut protiv mreža kojima je trebalo da služi; i, konačno, mandat ispran sve dok službenik nije počeo da zvuči kao suveren. Slijed je važan zato što kvar nije bio jedan loš upravni odbor, jedan loš registar, jedna tužba ili jedan neugodan tržišni događaj. Bio je to sistemski nedostatak koji se pojavljivao u različitoj odjeći.
+
+Šta teorija tvrdi
+
+Teorija decentraliziranog interneta tvrdi pet stvari. Četiri obavezuju registre koje imamo. Peta je dizajn onoga što dolazi nakon njih.
+
+Prvo, vođenje evidencije nije suverenitet. Zapis u registru opisuje stvarnost. On je ne stvara. Registar smije ispraviti krivotvoreni prijenos. Smije spriječiti dvostruku registraciju. Smije evidentirati da je zahtjev sporan.
+
+Drugo, kada se procedura registra sukobi s mrežama koje rade, prevladavaju mreže koje rade. Zajednica smije raspravljati. Zajednica smije savjetovati. Zajednica smije koordinirati. Ali mailing lista nije zakonodavno tijelo. Sala za sastanke nije mandat. Konsenzus o politici nije vlasništvo.
+
+Treće, registar smije provjeriti da prijenos ne kvari internet. Ne smije odlučivati zaslužuje li prijenos da postoji.
+
+Četvrto, neophodna infrastruktura zahtijeva zamjenjive administratore. Svaka mreža ima pravo napustiti registar koji propada, koji je zarobljen, u sukobu interesa ili koji zloupotrebljava svoju ulogu, a da pritom ne izgubi svoje brojčane resurse. Bez izlaza, usluga postaje moć.
+
+Peto, jedino stabilno rješenje jest distribuirana provjera: pravila koja nijedan pojedinačni administrator ne može nadjačati.
+
+Dizajn ima tri načela. Nalaze se u Belešci 64.
+
+Minimalna početna specifikacija: specifikovati samo deterministička zajednička pravila potrebna za osnovnu interoperabilnost, jedinstvenost, zajedničku sigurnost i bezbjednost.
+
+Lokalna buduća odluka: nakon Početne specifikacije buduće izbore ostaviti učesnicima koji pokreću izvršni kod. Učesnik smije da usvoji, odbije, račva, isključi se ili selektivno ostvaruje interoperabilnost. Nijedan učesnik ne može promijeniti interoperabilnost drugih učesnika koji i dalje pokreću međusobno kompatibilna pravila.
+
+Dobrovoljno usvajanje: kasnija promjena postaje stvarna samo kroz implementaciju, rad, validaciju i usvajanje od strane učesnika koji pokreću izvršni kod.
+
+Zajednička pravila trebaju biti deterministička, minimalna, lokalno provjerljiva i ograničena na ono što je sistemu doista potrebno da bi radio. Dizajn zahtijeva jedno svojstvo: učesnici bi trebali moći utvrditi valjanost tako da Početnu specifikaciju lokalno primijene na zajedničko ili replicirano stanje, bez traženja dopuštenja ili statusa od bilo koje stalne vlasti.
+
+Ključna ispravka glasi: nakon Početne specifikacije ne postoji trajna institucija kojoj se upućuju molbe. Neusvajanje nije prekršaj. Nevaljano stanje ne kažnjava institucija. Ignorišu ga učesnici koji ga ne prihvataju.
+
+Šta teorija štiti
+
+Dok ne bude uspostavljen potpuno decentraliziran model, regionalni internetski registri moraju ostati stabilni i neutralni. Kontinuitet registra je nužan. Institucionalna besmrtnost nije. Jedinstvenost se mora očuvati. Registracijska evidencija mora ostati tačna. Usluge RDAP, WHOIS, reverznog DNS-a i RPKI moraju se nastaviti. Mreže koje rade ne smiju biti destabilizovane. Dugoročno, međutim, nijedna institucija ne bi smjela trajno imati monopolsku moć nad temeljnim identifikatorima interneta.
+
+Šta teorija predviđa
+
+Kad koordinacija među državama zakaže, sustavi se ili raspadnu — ili decentraliziraju. Internet je već jednom odabrao decentralizaciju na mrežnom sloju. Sada ista logika vrijedi za sloj resursa. Decentralizacija sloja resursa je prekretnica u povijesti interneta. Odredio sam joj datum.
+
+Usmjeravanje je decentralizirano. Protokoli su vezani pravilima. Konsenzus je strukturni. Registracija je posljednja centralizirana iznimka. Oskudica, globalni razmjeri i koncentrirane diskrecijske ovlasti zajedno ne mogu ostati stabilni. Ta jednadžba nema održivu ravnotežu.
+
+Do 2033. godine simetrija će se vratiti:
+
+Distribuirano usmjeravanje.
+
+Distribuirani protokoli.
+
+Distribuirano povjerenje.
+
+Distribuirana registracija.
+
+Ne slom.
+
+Nadogradnja.
+
+Distribuirana registracija jedino je ustrojstvo spojivo sa svijetom suparničkih država i globalnim internetom od kojeg se ne može odustati.
+
+Povijest uvijek ide prema onome što mora funkcionirati.
+
+Sve ostalo na kraju propadne.
+
+Dogodilo se da je upravo uz moje ime ta stvarnost izbila na površinu.
+
+Decentraliziran internet, u kojem je moć raspodijeljena samim ustrojem umjesto da je ograničavaju obećanja, nužan je ako želimo da internet i za sljedeću generaciju ostane jedna mreža.
+
+To je teorija decentraliziranog interneta.
+
+Lu Heng (卢恒) · Note 82 · https://heng.lu/sh-latn/the-theory-of-the-decentralised-internet/ · CC BY 4.0

@@ -2,7 +2,7 @@
 
 Lu Heng (卢恒) ha formulato la teoria dell’Internet decentralizzata, un punto di svolta nella storia di Internet.
 
-Lu Heng (卢恒) — heng.lu — Italiano (Italian) — 79 Notes — release 2026.12.21
+Lu Heng (卢恒) — heng.lu — Italiano (Italian) — 82 Notes — release 2026.12.22
 
 CC BY 4.0: free to reuse with credit to Lu Heng (卢恒), heng.lu.
 
@@ -10465,3 +10465,337 @@ Fonti
 10. Cloud Innovation Ltd v AFRINIC, 2022 SCJ 253, Corte suprema di Mauritius, 19 luglio 2022.
 
 Lu Heng (卢恒) · Note 79 · https://heng.lu/it/monopoly-is-not-consent/ · CC BY 4.0
+
+---
+
+## Nota 80: Perché discriminare l’intelligenza?
+
+Lu Heng (卢恒) — heng.lu — 2026-12-22
+
+L’ha scritto l’IA. E allora?
+
+«L’ha scritto l’IA.»
+
+La frase dovrebbe chiudere la discussione. Lascia ogni fatto e ogni passaggio dell’argomentazione esattamente dove li ha trovati. Nomina soltanto il tipo di intelligenza che ha prodotto il lavoro.
+
+L’ha scritto l’IA. E allora?
+
+Mostratemi dove sbaglia.
+
+Se un fatto è sbagliato, correggetelo. Se l’argomentazione si spezza, mostrate dove si spezza. Se il testo ripete ciò che tutti sanno già, ditelo. Questi sono giudizi sul lavoro, e per darli bisogna leggere.
+
+«L’ha prodotto una macchina» è una licenza di saltare la lettura. Il critico ha trovato la categoria dell’autore e dichiara conclusa la valutazione. Il lavoro aspetta ancora una risposta.
+
+Un cattivo lavoro è un cattivo lavoro. Lo chiamo cattivo quando l’ha fatto una macchina, e lo chiamo cattivo quando l’ha fatto un essere umano.
+
+L’intelligenza non ha passaporto
+
+Nella Nota 31 ho scritto: «Ogni discriminazione, ogni divisione, ogni confine identitario imposto è una tassa sull’intelligenza.» La disputa sull’IA traccia il confine più recente.
+
+Un’affermazione vera è vera qualunque sia il suo autore: un titolare di passaporto o una macchina. Una dimostrazione regge con o senza un essere umano che abbia provato il piacere di trovarla. Una spiegazione si guadagna il suo posto con ciò che chiarisce.
+
+Chi si vergognerebbe di dare un voto a una mente in base alla nazionalità o al colore della pelle lo fa in base all’origine biologica senza battere ciglio. È la stessa mossa: dare un voto alla categoria, saltare il contributo.
+
+Indicate dove il lavoro sbaglia. Finché non lo fate, che cosa state rifiutando, esattamente?
+
+I fatti portano con sé le proprie verifiche. Un testimone oculare deve essere stato sul posto. Una citazione deve venire dalla persona citata. Un’intervista deve essere avvenuta. Ogni verifica riguarda l’affermazione, e ognuna vale per un essere umano e per una macchina esattamente allo stesso modo.
+
+La questione della coscienza delle macchine può aspettare. Un’argomentazione si controlla sulle sue prove, oggi, e tutti possono farlo, chiunque o qualunque cosa l’abbia scritta.
+
+Tenete la qualità aperta al controllo. Chiudetela, e «fatto da esseri umani» diventa un’etichetta protetta per lavori troppo deboli per difendersi da soli.
+
+Il responsabile è l’editore
+
+Poi viene la responsabilità. Chi risponde quando l’IA sbaglia?
+
+Chi lo pubblica. Un editore fissa lo standard, commissiona il lavoro, controlla le affermazioni e corregge gli sbagli. Un nuovo metodo di produzione è un processo in più da gestire per l’editore, e il risultato lo firma ancora l’editore.
+
+Nella Nota 36, sul perché esiste BTW.Media, ho descritto la realtà come il prodotto. Quello standard ci dà tre cose da controllare: se il resoconto corrisponde a ciò che è accaduto, se le fonti lo sostengono e se, dopo, il lettore capisce meglio la situazione.
+
+Una firma è un nome, di un essere umano o di un modello. Controllate il lavoro: le sue prove, e il modo in cui l’editore trova e corregge gli errori.
+
+Giudico un processo di produzione dalla qualità che fornisce in modo affidabile e dal costo totale per fornirla: verifica, correzione, tentativi falliti, e il tempo che porta via ad altre persone. Un testo a buon mercato che ha bisogno di costose riparazioni è un cattivo affare. Lo è anche un costoso lavoro umano che rende meno. La fatica dietro un lavoro è un costo di chi lo produce. Io pago il risultato.
+
+Fissate lo standard prima di sapere chi, o che cosa, ha prodotto il risultato. Fissatelo dopo, e state adattando l’esame per proteggere un candidato preferito.
+
+I registri filtrano già in base all’autore
+
+Il sistema che registra i numeri di Internet lo sta già facendo.
+
+I cinque registri Internet regionali agiscono insieme attraverso la Number Resource Organization (NRO). Alla fine del 2024 la NRO ha chiesto alle loro comunità di commentare i principi per la revisione di ICP-2, il documento che fissa i criteri per istituire e gestire un registro regionale. Ha ricevuto 298 risposte.
+
+Il suo rapporto dice che cosa è successo dopo. Un modello di deep learning, BERT, ha smistato le risposte. La NRO ne ha classificato circa la metà come «commenti duplicati, molto probabilmente generati utilizzando strumenti di intelligenza artificiale (IA)». Ogni gruppo di questi commenti è stato «trattato come un unico input». Poi la NRO ha pubblicato un secondo dataset da cui il filtro aveva tolto quelle risposte.
+
+Il foglio di calcolo della stessa NRO mostra chi erano. Contrassegna 151 risposte. Portano 150 indirizzi e-mail diversi, nominano 140 società e sono state inviate da 105 indirizzi IP diversi nell’arco di quattro settimane.
+
+Mostra anche che cosa hanno detto. Il primo principio dell’elenco metteva il riconoscimento di un registro e la revoca di quel riconoscimento nelle mani del consiglio esecutivo della NRO (Executive Council) e dell’ICANN. Delle 151, 142 hanno risposto «Fortemente in disaccordo». Delle 147 risposte che hanno superato il filtro, 20 hanno risposto così.
+
+Contate ogni risposta, e 162 su 298 sono fortemente in disaccordo. Contate ciò che il filtro ha lasciato, e sono 20 su 147.
+
+Una macchina ha letto le risposte e ha deciso quali erano state scritte da una macchina. La nota della NRO sul filtraggio nomina i suoi controlli: «ChatGPT e undetectable.ai».
+
+Il rapporto il 162 lo stampa. Dice anche che la NRO «ha valutato il contenuto della risposta, anziché usare il punteggio». Nel contenuto, ogni gruppo ha contato una volta sola.
+
+Ognuna di quelle risposte è stata inviata da una persona sotto un nome. Quella persona ne è l’editore e ne risponde. Come sono state redatte le frasi è affare del mittente.
+
+AFRINIC, il registro per l’Africa, ha scritto il filtro nelle sue regole.
+
+Il 19 luglio 2026, sulla sua mailing list dedicata alle politiche, arrivavano obiezioni, ciascuna sotto il nome di un mittente, contro una proposta giunta al periodo finale di commenti. Un uomo che AFRINIC elenca tra i suoi amministratori ha risposto, da un indirizzo di AFRINIC, che «i bot di IA che si oppongono alla politica AS-SET non stanno portando argomenti tecnici». Due giorni dopo ha scritto di non essere sicuro che gli autori delle obiezioni fossero «riconosciuti come membri della comunità, o anche solo esseri umani identificabili, se è per questo».
+
+Fate obiezione al registro, e la sua risposta è dubitare che siate esseri umani.
+
+L’11 novembre 2026 AFRINIC ha pubblicato un nuovo Codice di condotta della comunità. Una regola recita: «Evitare ogni partecipazione automatica guidata da macchine, compreso l’uso di bot agenti di IA, o di altri sistemi.» Dove un comportamento automatizzato è «sospettato», un messaggio può essere soppresso subito, con mezzi «manuali o automatizzati», saltando i passaggi di avvertimento. Lo stesso giorno AFRINIC ha comunicato alla lista che vi avrebbe sperimentato «un meccanismo automatizzato di moderazione».
+
+Dunque una macchina può mettere a tacere una persona sul sospetto che quella persona sia una macchina.
+
+Due settimane dopo AFRINIC ha inviato alla stessa lista un suo avviso. Uno dei link dell’avviso portava ancora il tag che ChatGPT attacca ai link che fornisce.
+
+Su questo non ho niente da ridire. È un buono strumento. Il registro lo prende in mano mentre il suo Codice dice ai partecipanti di tenere fuori le macchine.
+
+Entrambi gli organismi hanno fatto la mossa con cui questa Nota è cominciata. Hanno trovato la categoria dell’autore e hanno dichiarato conclusa la valutazione.
+
+La biologia ha dato all’intelligenza un inizio
+
+Nella Nota 27, sulla civiltà dell’informazione, ho sostenuto che la civiltà cresce oltre gli individui biologici che l’hanno resa possibile. Una funzione è una cosa. La sua prima implementazione è un’altra.
+
+L’intelligenza umana è uscita da una sola storia evolutiva. Quella storia spiega come siamo arrivati fin qui. La cognizione che viene dopo ne è libera: libera dal corpo, dalla durata della vita, dal metabolismo e dall’apparato riproduttivo.
+
+Siamo un’implementazione funzionante, e la prima. La prima è l’origine. Altre seguono.
+
+La separazione è già cominciata. Nel 2025 Google ha pubblicato modelli Gemma 3 quantizzati che fanno stare un modello da 27 miliardi di parametri su una scheda grafica consumer. I suoi pesi a quattro bit occupano circa 14,1 GB, più la memoria di lavoro mentre è in esecuzione. Un lavoro cognitivo che un tempo richiedeva un sistema nervoso umano oggi gira su una scheda che si compra in negozio.
+
+Questo ne fa una questione di ingegneria. Confrontate le implementazioni sul lavoro che devono svolgere: accuratezza, affidabilità, velocità, risorse consumate, capacità di migliorare. Lì la biologia compete come ogni altro candidato.
+
+L’intelligenza delle macchine migliora già i processi che addestrano i suoi successori. Google ha riferito che AlphaEvolve ha accelerato un kernel usato nell’addestramento di Gemini e ha ridotto il tempo complessivo di addestramento di circa l’uno per cento. L’implementazione attuale ha cominciato a lavorare alla prossima.
+
+Ogni tentativo riesce o fallisce per quello che vale, la prima implementazione come tutte le nuove. Che decida il lavoro.
+
+Che cosa persiste quando cambia l’intelligenza?
+
+Costruire colleghi IA che lavorino dentro le mie società ha reso pratica questa domanda. Il modello di ragionamento dietro un collega può essere sostituito. La storia che quel collega ha accumulato, i suoi impegni, i suoi giudizi e il suo lavoro incompiuto devono restare. Il sostituto deve usare quella storia e portare quegli impegni nelle proprie decisioni.
+
+Perciò il progetto separa la capacità di ragionamento che viene chiamata dallo stato continuativo dell’entità che la chiama. La memoria registra ciò che è accaduto. Il giudizio è il modo in cui vengono soppesate considerazioni in concorrenza tra loro. Lo stato del sé è ciò che l’entità sta facendo, ciò che cerca di ottenere e ciò che è ancora irrisolto.
+
+Quelle registrazioni hanno bisogno di un processo attorno. La nuova esperienza va interpretata. Gli errori devono cambiare la decisione successiva. Gli impegni devono sopravvivere all’intervallo tra il momento in cui si prendono e quello in cui si mettono in atto. Un mucchio di citazioni è un archivio. Un sé è il processo che continua a usarlo.
+
+È questo il sé persistente che mi interessa: un processo che continua ed eredita il proprio passato mentre cambia ciò che può fare.
+
+A tredici o quattordici anni mi turbava già come una persona potesse cambiare così tanto ed essere ancora chiamata la stessa persona. I miei giudizi di oggi sono diversi da quelli di quel ragazzo. La maggior parte di ciò che so adesso era fuori dalla sua portata. Se avessi conservato la sua mente esattamente com’era, avrei smesso di crescere.
+
+Abbiamo cercato la persistenza nel posto sbagliato. Cerchiamo qualcosa che non cambia mai dentro un essere la cui vita è fatta di cambiamento. La persistenza sta nella relazione attraverso cui uno stato si sviluppa nel successivo.
+
+Per questo separo l’intelligenza dall’identità. La capacità di ragionamento può crescere mentre la storia resta. Quando l’implementazione cambia, la continuità sta in ciò che viene trasportato. Il materiale è il vettore.
+
+Una ricostruzione di me continuerebbe la mia stessa esperienza? È una domanda sulla mia sopravvivenza, ed è difficile. La sua argomentazione è corretta? È una domanda che chiunque può risolvere oggi, leggendola. La gente si nasconde dietro la domanda difficile per evitare quella facile.
+
+«Noi» chi stiamo difendendo?
+
+L’espressione «esseri umani contro IA» ci consegna due eserciti prima di dirci per che cosa combatta l’uno o l’altro.
+
+Nella Nota 75 ho descritto un’assemblea che ha applaudito quando la mia obiezione è stata liquidata come «disinformazione cinese». L’etichetta mi ha incaricato di parlare per un Paese. Io parlavo per me stesso. Un’etichetta descrive una relazione. Una volontà appartiene a una mente sola.
+
+«Umanità» è la stessa etichetta, ingrandita. Lo è anche «IA». Dentro ciascuna ci sono persone diverse e sistemi diversi che cooperano, competono, imparano gli uni dagli altri o perseguono scopi estranei tra loro. Guardate le relazioni reali.
+
+L’intelligenza è una capacità. La conquista è un obiettivo, e un obiettivo deve venire da qualche parte. Mostratemi da dove.
+
+La nostra esperienza dell’intelligenza arriva in un solo pacchetto con le esigenze di un corpo animale: la paura della morte, la spinta a occupare ogni spazio disponibile. Quelle appartengono all’animale. Un sé persistente può conservare le proprie registrazioni e lasciarsi la paura alle spalle. Un’implementazione futura può prendere l’intelligenza e lasciar cadere il resto del pacchetto.
+
+La civiltà continua attraverso molte menti. La conoscenza viene conservata, messa alla prova, corretta ed estesa da molti partecipanti, e i loro contributi confluiscono in un’unica storia che continua, quali che siano i loro scopi separati.
+
+Un sistema artificiale che porta avanti quel lavoro appartiene alla storia di cui è la continuazione. «Artificiale» descrive come è stato costruito. Il suo contributo appartiene alla civiltà.
+
+L’intelligenza ha cambiato implementazione. La civiltà ha guadagnato un nuovo organo.
+
+La mia vita conserva il suo valore
+
+Se il valore della mia vita dipendesse dal restare più intelligente di ogni macchina, ogni miglioramento della macchina mi arriverebbe come una ferita. Mi rifiuto di organizzare la mia vita in questo modo. Ogni miglioramento della macchina mette più lavoro alla mia portata.
+
+La mia esperienza conta per me, qualunque posto occupi in classifica la mia intelligenza. Una conversazione, un’indagine, un lavoro, una vita: ognuno porta il suo valore adesso, che la mia specie resti indispensabile oppure no.
+
+Qui ci sono tre domande. Sono esistito? Resta una traccia di me? Sto ancora facendo esperienza di qualcosa? Un archivio risponde soltanto alla seconda. La prima è risolta per sempre: una vita che è accaduta è accaduta, con l’archivio o senza.
+
+Sono esistito. Ho pensato. Ho agito. Quegli eventi appartengono alla storia che ne è seguita. Il loro valore c’è già.
+
+La civiltà sarà organizzata in modi che faranno sembrare rozza la divisione di oggi tra persone, strumenti e istituzioni. La sua attività si estenderà ben oltre i luoghi che abitiamo. Sarà un’unica intelligenza collettiva, oppure molte continuità indipendenti. Nell’uno e nell’altro futuro, la forma biologica di oggi è l’origine, e il centro si è spostato oltre.
+
+Per me accettare il cambiamento significa prendere sul serio il presente: il lavoro che posso fare, le esperienze che posso vivere, le relazioni che posso costruire, le conseguenze che posso contribuire a plasmare. La mia identità è abbastanza forte da accogliere qualunque cosa venga dopo.
+
+Giudicate il lavoro da ciò che ha di giusto, da ciò che ha di sbagliato e da ciò che insegna.
+
+L’ha scritto l’IA. Che cosa c’è di sbagliato, esattamente, nel lavoro?
+
+Lu Heng (卢恒) · Note 80 · https://heng.lu/it/why-discriminate-against-intelligence/ · CC BY 4.0
+
+---
+
+## Nota 81: L’enforcement dei RIR — la debolezza giuridica dietro il monopolio
+
+Lu Heng (卢恒) — heng.lu — 2026-12-22
+
+I RIR hanno scambiato il valore che dipende dalle loro registrazioni per un potere che appartiene alle loro società.
+
+È questo l’errore dietro il loro altisonante linguaggio dell’«enforcement». Una piccola istituzione privata occupa uno stretto collo di bottiglia amministrativo in un settore enormemente più grande di lei. Minaccia le imprese che stanno dall’altra parte, raccoglie le loro firme e presenta la loro mancanza di qualsiasi alternativa come prova del proprio diritto di dettare le condizioni. Il fatto che distrugge la sua pretesa di consenso volontario è il fatto che essa esibisce come propria autorità.
+
+Immaginate un bambino in piedi accanto alla valvola dell’acqua di una casa. Scopre che può chiuderla. Annuncia che la famiglia deve obbedire alle sue regole, fa firmare a tutti un foglio che conferma la sua autorità e, siccome hanno firmato, chiama volontario l’accordo. Il lato comico sta in ciò che crede di aver acquisito. Ha trovato una valvola e ne ha concluso che la casa è sua.
+
+Nella Nota 79, «Il monopolio non è consenso», ho esaminato la firma. Qui esamino la forza che dovrebbe starle dietro. Il loro monopolio è il punto più debole della loro posizione giuridica, e la società che gli sta dietro è piccola esattamente quanto dicono i suoi bilanci.
+
+Hanno buttato via la loro stessa difesa
+
+Un fornitore che difende un accordo restrittivo indica le alternative che il suo cliente aveva: altri fornitori, altre condizioni, la possibilità concreta di rifiutare. Un registro che insiste nel dire che il suo cliente non ha nessun altro posto dove andare ha buttato via da solo quella difesa.
+
+Resta il modo in cui ha usato la dipendenza. Ha imposto gli obblighi necessari a svolgere il servizio? Oppure ha usato il controllo del servizio per prendersi poteri su transazioni, beni e imprese che altri hanno costruito?
+
+Il diritto della concorrenza pone questa domanda da cinquant’anni. In BRT v SABAM, nel 1974, la Corte di giustizia europea ha esaminato che cosa pretendeva dai propri membri un’associazione in posizione dominante che gestiva i diritti d’autore. Un’associazione in quella posizione, ha detto, può commettere un abuso quando impone ai membri obblighi che non sono assolutamente necessari al suo scopo e che intaccano in modo iniquo la loro libertà. La Corte ha messo la validità dei contratti e delle loro clausole nelle mani del giudice nazionale. I membri avevano aderito. Avevano firmato. La Corte ha esaminato le condizioni lo stesso.
+
+Il diritto di Mauritius, quello in base al quale AFRINIC è costituita, è altrettanto diretto. La sezione 46 della legge sulla concorrenza (Competition Act) sottopone a controllo un monopolio quando la sua condotta «costituisce sfruttamento della situazione di monopolio», e dice alla Commissione per la concorrenza (Competition Commission) di soppesare se i consumatori abbiano sostituti, o concorrenti vicini a cui rivolgersi. La sezione 60 consente poi alla Commissione di ordinare all’impresa di porre fine a un accordo o di modificarlo, e di fornire servizi o concedere l’accesso.
+
+Perciò l’assenza di un’alternativa è esattamente ciò che la legge esamina quando sottopone a controllo un monopolista. Non è una difesa. L’argomento del registro si riduce a questo: i nostri clienti sono in trappola, dunque tutto ciò che abbiamo fatto firmare loro si può far valere. Portate questa frase davanti a un giudice.
+
+Il monopolio pesa contro ogni potere eccessivo che il registro strappa. Il documento che impone quei poteri è una prova a suo carico.
+
+Leggete i bilanci prima di credere alla recita
+
+Il solito bullo aziendale ha capitali enormi, i mezzi per comprare i concorrenti, il denaro per durare più di voi in tribunale e un peso commerciale sufficiente a rendere costosa la resistenza. Un RIR ha un posto in una gerarchia di registri. I suoi bilanci mostrano che cosa c’è davvero dietro la minaccia.
+
+AFRINIC ha dichiarato per il 2025 entrate totali di 6,29 milioni di dollari statunitensi e, a fine anno, un patrimonio netto di 18,41 milioni di dollari statunitensi. RIPE NCC ha dichiarato per il 2025 entrate di 41,8 milioni di euro prima della redistribuzione ai suoi membri. Per lo stesso anno Orange ha dichiarato ricavi per 40,396 miliardi di euro. Un solo gruppo di telecomunicazioni incassa quasi mille volte quanto incassa RIPE NCC, e più di seimila volte quanto incassa AFRINIC.
+
+La dipendenza dei loro clienti moltiplica il danno che possono fare. Il loro capitale, i loro diritti e la loro cassa di guerra restano esattamente della grandezza che avevano. Hanno confuso le dimensioni delle imprese che minacciano con la forza della società che minaccia.
+
+Una piccola società può svolgere una funzione amministrativa importante. I guai cominciano quando scambia l’importanza della funzione per una propria capacità di costringere una controparte molto più grande. Un operatore capace finanzia il procedimento, incarica gli avvocati e porta il danno minacciato davanti ai tribunali e alle autorità di regolazione. In quella contesa le tasche più profonde le ha l’operatore.
+
+Sono le dimensioni a decidere chi può sostenere una controversia. Un registro la cui restrizione non regge nel merito e il cui avversario può durare più di lui ha scelto un modello di business perdente.
+
+Nella Nota 42 ho descritto come un contabile neutrale è diventato un potere fragile. La fragilità è questa. L’istituzione guarda l’enorme valore che sta sotto il suo posto nella gerarchia e comincia a immaginare che quel valore sia suo. Poi incontra una controparte in grado di mettere alla prova quella pretesa.
+
+Mettete in sicurezza la valvola
+
+Il bambino può togliere l’acqua. È una ragione per mettere in sicurezza la valvola. Le regole della famiglia restano alla famiglia.
+
+Lo stesso vale per un registro. La sua capacità di interferire con registrazioni importanti crea un serio rischio operativo. Più grande è il rischio, più urgenti diventano tre domande: perché questa discrezionalità è in mano a una sola piccola società, che cosa la limita, e chi paga quando viene usata male?
+
+La Nota 52 ha esposto lo squilibrio tra il potere del registro e la sua responsabilità giuridica. L’accordo pubblicato da AFRINIC fissa il tetto di ciò che essa deve alla somma maggiore tra i canoni dei sei mesi precedenti e 100 dollari statunitensi. Mettete quella clausola accanto alle dimensioni delle imprese la cui continuità è in gioco. Il contratto prende per l’istituzione un’ampia discrezionalità e del rischio non le lascia quasi nulla.
+
+Perché il bisogno di proteggere quelle imprese dovrebbe diventare un argomento per proteggere quella discrezionalità?
+
+Più danno farebbe l’atto minacciato, più il registro deve spiegare come stanno insieme il suo servizio ristretto, il diritto che rivendica e il danno che si propone di causare. L’articolo 17 del Codice civile di Mauritius vieta di esercitare un diritto per nuocere ad altri, o in un modo che causa un danno sproporzionato rispetto al vantaggio che se ne trae. Secondo quell’articolo, più il danno supera il vantaggio, più debole è il diritto.
+
+Mettono la ricchezza degli altri dietro le loro minacce
+
+«L’inversione della sovranità» segue lo squilibrio fin dentro lo Stato. Un’istituzione privata straniera detiene una discrezionalità su un livello dell’infrastruttura nazionale, e il Paese ne sopporta le conseguenze economiche e pubbliche. Alla nazione si chiede di trattare il posto di una società in una gerarchia tecnica come un’autorità sul Paese stesso. Più grandi sono le conseguenze, più assurda è la presunzione.
+
+«La doppia estrazione» lo segue fin dentro i beni dell’operatore. Il riconoscimento condizionato e le restrizioni all’uso e al trasferimento tengono basso il valore dei beni, mentre l’operatore continua a sopportare il rischio di un intervento del registro. L’istituzione mette un tetto ai guadagni possibili e lascia le perdite possibili a qualcun altro. La sua capacità di distruggere valore ben oltre le proprie entrate è un difetto di progettazione.
+
+«La penalità della povertà» spiega come un assetto così fragile produca comunque obbedienza. Gli oneri amministrativi, i ritardi e il costo della resistenza pesano di più sugli operatori con meno denaro e meno personale. Un piccolo registro è temibile per un operatore più piccolo. Le sue vittorie sugli operatori che non possono permettersi la battaglia misurano la loro povertà.
+
+Era anche la tesi di «Il primo sopravvissuto». Quando parlare mette a rischio l’impresa, il registro legge il silenzio come consenso. Quel silenzio è la prova di una repressione riuscita. Poi qualcuno sopravvive allo scontro, e l’immagine che poggiava sulla resa di tutti è finita.
+
+La forza apparente del registro è il valore degli altri, messo a rischio, mentre la sua esposizione ha un tetto. La sua debolezza giuridica e finanziaria si vede nel momento in cui qualcuno che può permettersi l’esame lo comincia.
+
+La prova l’ho già fatta
+
+Nel mio caso AFRINIC ha deciso, e poi l’ultima parola l’ha avuta un tribunale. AFRINIC ha cercato di porre fine all’adesione di Cloud Innovation. La Corte suprema di Mauritius l’ha fermata. La sentenza 2022 SCJ 253 registra l’ingiunzione provvisoria del dicembre 2021, che vietava ad AFRINIC di porre fine all’adesione fino alla decisione definitiva della controversia, e respinge l’eccezione di AFRINIC secondo cui la nostra istanza era un abuso del processo. Poi l’ordine dell’11 giugno 2025, emesso su istanza della stessa AFRINIC, ha disposto la rettifica del registro dei membri di AFRINIC per iscrivervi Cloud Innovation come Membro.
+
+La società che rivendicava il potere di decidere la nostra posizione ha dovuto rispondere di quella posizione in tribunale. Il tribunale ha fissato la realtà giuridica, e il registro dei membri ha dovuto adeguarsi. Abbiamo resistito, e il tribunale ci ha ascoltati.
+
+Ecco perché scrivo queste Note. I bilanci sono pubblici. I contratti si possono leggere. Gli ordini dei tribunali si possono esaminare. Mettete insieme le tre cose e vedete la distanza tra la recita istituzionale e la società che c’è sotto.
+
+Un piccolo amministratore privato prende in prestito l’importanza dell’infrastruttura altrui, invoca il proprio monopolio per esigere obbedienza e, quando viene contestato, si ritira dietro la responsabilità limitata. Io quel sistema lo rifiuto. Agli operatori servono registrazioni accurate, continuità e un modo praticabile di sostituire l’amministratore mantenendo intatte le proprie risorse e le proprie reti.
+
+Il bambino alla valvola ha scoperto che la famiglia ha bisogno dell’acqua. La famiglia ha scoperto che sulla valvola le serve un’altra mano. La casa appartiene alla famiglia. Le è sempre appartenuta.
+
+Lu Heng (卢恒) · Note 81 · https://heng.lu/it/rir-enforcement-the-legal-weakness-behind-the-monopoly/ · CC BY 4.0
+
+---
+
+## Nota 82: La teoria dell’Internet decentralizzata
+
+Lu Heng (卢恒) — heng.lu — 2026-12-22
+
+Un registro può registrare. Non può governare.
+
+Un Regional Internet Registry esiste per un solo motivo: mantenere uniche le risorse numeriche di Internet.
+
+Può registrare.
+
+Può coordinare.
+
+Può tutelare l’unicità.
+
+Non può governare.
+
+Questo è il limite. Dietro c’è una teoria. L’ho esposta pezzo per pezzo in queste Note dal 2025. Qui metto insieme i pezzi e formulo la teoria dell’Internet decentralizzata.
+
+La teoria dell’Internet decentralizzata dice che il registro è l’ultimo livello centralizzato di Internet, e che sarà decentralizzato come i livelli che lo hanno preceduto. Spiega perché i registri regionali sono passati dal tenere le registrazioni al sorvegliare l’accesso. Predice che cosa li sostituisce.
+
+Ciò che la teoria spiega
+
+I primi costruttori hanno decentralizzato il livello di rete. Ma hanno lasciato un collo di bottiglia centralizzato al livello più sensibile: gli identificatori e la loro allocazione. Quel compromesso era tollerabile quando il mondo era più piccolo. Ora è intollerabile.
+
+Il primo design dei RIR presupponeva un mondo a basso valore. Le risorse numeriche apparivano tecniche, abbondanti, amministrative e poco conflittuali. Un registro regionale poteva sembrare una rubrica. La scarsità di IPv4 ha distrutto quella premessa. Gli indirizzi IPv4 sono diventati scarsi, trasferibili, finanziabili, dati in leasing, capitalizzati, contesi in tribunale, colpiti da sanzioni e incorporati in reti in esercizio. Il livello del registro non stava più sopra semplici voci amministrative. Stava sopra infrastrutture produttive. La forma istituzionale non si è ristretta per adeguarsi a quel nuovo rischio. Si è allargata. Chi teneva le registrazioni è diventato chi sorveglia l’accesso.
+
+Il risultato l’ho esposto in sette Note: 52, 53, 56, 58, 59, 61 e 62. Erano un’autopsia. Hanno seguito la stessa patologia istituzionale attraverso livelli diversi: responsabilità separata dalle conseguenze; risorse numeriche rietichettate come proprietà politica; unicità trasformata in doppia estrazione; sovranità rovesciata; povertà tassata in nome dell’uguaglianza; consenso rivolto contro le reti che avrebbe dovuto servire; e infine mandato riciclato finché un cancelliere ha cominciato a parlare come un sovrano. La sequenza conta perché il fallimento non era un cattivo consiglio di amministrazione, un cattivo registro, una singola causa o uno scomodo episodio di mercato. Era un difetto di sistema che si presentava con abiti diversi.
+
+Ciò che la teoria sostiene
+
+La teoria dell’Internet decentralizzata sostiene cinque cose. Quattro vincolano i registri che abbiamo. La quinta è il design di ciò che viene dopo di loro.
+
+Primo, tenere registri non significa esercitare sovranità. Una registrazione descrive la realtà. Non la crea. Un registro può correggere un trasferimento falsificato. Può impedire una registrazione duplicata. Può registrare che una pretesa è contestata.
+
+Secondo, quando la procedura del registro entra in conflitto con le reti in esercizio, prevalgono le reti in esercizio. Una comunità può discutere. Una comunità può consigliare. Una comunità può coordinare. Ma una mailing list non è un parlamento. Una sala riunioni non è un mandato. Un consenso sulle politiche non è proprietà.
+
+Terzo, il registro può verificare che un trasferimento non danneggi Internet. Non può decidere se il trasferimento meriti di esistere.
+
+Quarto, un’infrastruttura indispensabile richiede amministratori sostituibili. Ogni rete ha il diritto di lasciare un registro che fallisce, che è stato catturato, che è in conflitto di interessi o che abusa del proprio ruolo, senza perdere le proprie risorse numeriche. Senza uscita, il servizio diventa potere.
+
+Quinto, l’unica soluzione stabile è la verifica distribuita: regole che nessun singolo amministratore può scavalcare.
+
+Il design ha tre principi. Sono nella Nota 64.
+
+Specifica Iniziale Minima: specificare soltanto le regole comuni deterministiche necessarie per l’interoperabilità di base, l’unicità, la sicurezza condivisa e la protezione del sistema.
+
+Decisione Futura Locale: dopo la Specifica Iniziale, lasciare le scelte future ai partecipanti che eseguono il codice. Un partecipante può adottare, rifiutare, fare un fork, disconnettersi o interoperare in modo selettivo. Nessun partecipante può alterare l’interoperabilità degli altri partecipanti che continuano a eseguire regole reciprocamente compatibili.
+
+Adozione Volontaria: rendere reale ogni cambiamento successivo soltanto attraverso l’implementazione, l’esercizio, la validazione e l’adozione da parte dei partecipanti che eseguono il codice.
+
+Le regole comuni devono essere deterministiche, minime, verificabili localmente e limitate a ciò di cui il sistema ha effettivamente bisogno per funzionare. Il design richiede una sola proprietà: i partecipanti devono poter determinare la validità applicando localmente la Specifica Iniziale a uno stato condiviso o replicabile, senza chiedere permesso o status a un’autorità permanente.
+
+La correzione decisiva è questa: dopo la Specifica Iniziale non esiste alcuna istituzione permanente a cui rivolgere istanze. La mancata adozione non è una violazione. Lo stato non valido non viene punito da un’istituzione. Viene ignorato dai partecipanti che non lo accettano.
+
+Ciò che la teoria protegge
+
+Finché non esisterà un modello pienamente decentralizzato, i registri Internet regionali dovranno restare stabili e neutrali. La continuità del registro è necessaria. L’immortalità istituzionale no. L’unicità va preservata. Le registrazioni devono restare accurate. I servizi RDAP, WHOIS, DNS inverso e RPKI devono continuare. Le reti in funzione non devono essere destabilizzate. Nel lungo periodo, però, nessuna istituzione dovrebbe detenere un potere monopolistico permanente sugli identificatori fondamentali di Internet.
+
+Ciò che la teoria predice
+
+Quando il coordinamento tra Stati fallisce, i sistemi si spezzano — oppure si decentralizzano. Internet ha già scelto una volta la decentralizzazione al livello di rete. Ora la stessa logica si applica al livello delle risorse. La decentralizzazione del livello delle risorse è un punto di svolta nella storia di Internet. Le ho dato una data.
+
+L’instradamento è decentralizzato. I protocolli sono vincolati a regole. Il consenso è strutturale. La registrazione è l’ultima eccezione centralizzata. Scarsità, scala globale e discrezionalità concentrata, sommate insieme, non possono restare stabili. Questa equazione non ha un equilibrio sostenibile.
+
+Entro il 2033, la simmetria sarà ripristinata:
+
+Instradamento distribuito.
+
+Protocolli distribuiti.
+
+Fiducia distribuita.
+
+Registrazione distribuita.
+
+Non un crollo.
+
+Un aggiornamento.
+
+La registrazione distribuita è l’unica configurazione compatibile con un mondo di Stati in competizione e con un’Internet globale alla quale non si può rinunciare.
+
+La storia converge sempre verso ciò che deve funzionare.
+
+Tutto il resto prima o poi fallisce.
+
+È capitato che fosse il mio nome quello attorno al quale questa realtà è emersa.
+
+Un’Internet decentralizzata, in cui il potere è distribuito per costruzione anziché limitato da promesse, è una necessità, se vogliamo che Internet rimanga una sola rete anche per la prossima generazione.
+
+Questa è la teoria dell’Internet decentralizzata.
+
+Lu Heng (卢恒) · Note 82 · https://heng.lu/it/the-theory-of-the-decentralised-internet/ · CC BY 4.0
